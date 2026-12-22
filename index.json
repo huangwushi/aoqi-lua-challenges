@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T09:42:54.503489Z",
+  "generatedAt": "2026-12-22T11:07:06.799430Z",
   "packs": [
     {
       "key": "growing_frenzy_dragon",
       "title": "逆生铸机·愈狂圣龙",
-      "version": 1,
+      "version": 2,
       "minSchemaVersion": 1,
       "activityId": 693001,
       "enabled": true,
-      "archivePath": "packs/growing_frenzy_dragon-v1.zip",
-      "size": 15138,
-      "sha256": "5e43412bbf6d8ce29ef10c9efdf72a44e04acd6f2c9fcda75eb34040e65c6999",
-      "archiveSha256": "dbe80c2cce91a8aa3892a6193c9a1651261254c900614b118ee9d0a5b6bd1a86"
+      "archivePath": "packs/growing_frenzy_dragon-v2.zip",
+      "size": 15605,
+      "sha256": "bcb5fb4e28bc34dc700f5e67625b0b8b7e6258a699c82bdd007f231f565a07ac",
+      "archiveSha256": "4623cd2501708b36efbd4daea81250667073f2d5e7fb89e6869baa9f14dd1bb8"
     }
   ],
   "publicKey": "03f897f00cb3df8dbfdc5720c1d574284acec616805afa9df191c058b76e29b78b",
-  "signature": "60098518e6c62853e3becdc4de4b1312328837b91504756f5c65c981ff8cfaa82c54ec4f95e310e91b7f5ee46f88297cbd496d15ee39d13bd2e916f3ea4534b8"
+  "signature": "fb28ca67c92f9d31bf2b8d9dcf0bd4fda60110eba77bb049c8542f18a7e1ba700afdc96c94cca82aff414df9ce5532f8bfe9218c8d232953f0a3d7a26d729109"
 }
