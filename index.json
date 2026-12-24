@@ -1,20 +1,32 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:51:53.994705Z",
+  "generatedAt": "2026-12-24T10:49:21.191285Z",
   "packs": [
     {
       "key": "growing_frenzy_dragon",
       "title": "逆生铸机·愈狂圣龙",
-      "version": 3,
+      "version": 4,
       "minSchemaVersion": 1,
       "activityId": 693001,
       "enabled": true,
-      "archivePath": "packs/growing_frenzy_dragon-v3.zip",
-      "size": 15886,
-      "sha256": "b9d906ba1b00c93220a21e105b4eb703d4e79996d3cc68822d02852e518fe41f",
-      "archiveSha256": "d7267e4a2c63d8bf934433156a6cedcdbe383cb8ce7edcdca9ccdea11973e076"
+      "archivePath": "packs/growing_frenzy_dragon-v4.zip",
+      "size": 16136,
+      "sha256": "a56ebf778351f18404b49061550edf177da7a30a65e6f0970ee2e8af30a80c94",
+      "archiveSha256": "1f584c38ac10497303bec0664a63afe11d81a75fbd25829fed012f38fd655401"
+    },
+    {
+      "key": "shadow_dragon_clg",
+      "title": "悼影圣龙挑战",
+      "version": 1,
+      "minSchemaVersion": 1,
+      "activityId": 527001,
+      "enabled": true,
+      "archivePath": "packs/shadow_dragon_clg-v1.zip",
+      "size": 16948,
+      "sha256": "98f68f5d81991060396300b01489f3efaae671aa62315d55debb5c92ad4863b0",
+      "archiveSha256": "bd9b4699839d254b7463b496545d14d82c974545ef5209acd00659f1a0309fda"
     }
   ],
   "publicKey": "03f897f00cb3df8dbfdc5720c1d574284acec616805afa9df191c058b76e29b78b",
-  "signature": "fa4ae090482f4ca6101945355f974750c0634a32f4083b6adab522eaeddbca6f1fabcbe3d4de2dce12830a68720ff46eb4344776e8b87f6cf7ce443da9525471"
+  "signature": "e4375e436075599552eb3a1373cde18aa33c8b705be47a5a76afd3c57069abb45a5e6876d3c32030caff5bed97503b1799e17d20e8e2b0e3f61ea452a7a6cfc7"
 }
