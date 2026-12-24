@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T15:42:44.555633Z",
+  "generatedAt": "2026-12-24T16:00:45.177719Z",
   "packs": [
     {
       "key": "growing_frenzy_dragon",
@@ -13,6 +13,18 @@
       "size": 16136,
       "sha256": "a56ebf778351f18404b49061550edf177da7a30a65e6f0970ee2e8af30a80c94",
       "archiveSha256": "1f584c38ac10497303bec0664a63afe11d81a75fbd25829fed012f38fd655401"
+    },
+    {
+      "key": "origin_god_dragon_clg",
+      "title": "星宇守望·超神龙尊",
+      "version": 1,
+      "minSchemaVersion": 1,
+      "activityId": 545001,
+      "enabled": true,
+      "archivePath": "packs/origin_god_dragon_clg-v1.zip",
+      "size": 16423,
+      "sha256": "854cc95f7f715ae89a9cf725a9949374e71518280bbebca0f4bd02081ef6158b",
+      "archiveSha256": "2985fab34be75ed6b1c6e415836b2edc11cf4cbcf4219a5cd6af432f70f3a1c2"
     },
     {
       "key": "origin_king_order_clg",
@@ -40,5 +52,5 @@
     }
   ],
   "publicKey": "03f897f00cb3df8dbfdc5720c1d574284acec616805afa9df191c058b76e29b78b",
-  "signature": "0886419612e46259ec2a3eabf858e8920dc0b3ac6359043b102b55c328ee9372564eb09d2410f63f372f7015a05201b35f02559b2940a5925fa0a1e7b6b7a28f"
+  "signature": "a6e9b13d38a1241799645f7a094c064220adf71570c4ad336584178fa2b5cd3d2d15501b7289b39788a65224682cc352cbb359135ebf0e6cbc2cb20d2c2d7ec8"
 }
