@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T12:07:09.220885Z",
+  "generatedAt": "2026-12-24T15:42:44.555633Z",
   "packs": [
     {
       "key": "growing_frenzy_dragon",
@@ -15,18 +15,30 @@
       "archiveSha256": "1f584c38ac10497303bec0664a63afe11d81a75fbd25829fed012f38fd655401"
     },
     {
+      "key": "origin_king_order_clg",
+      "title": "神怒王者·秩序",
+      "version": 1,
+      "minSchemaVersion": 1,
+      "activityId": 569001,
+      "enabled": true,
+      "archivePath": "packs/origin_king_order_clg-v1.zip",
+      "size": 13592,
+      "sha256": "6b35fbc860668f7b69d299902ba1b5b0bd071d955fb9834a6c7fc92d5387c776",
+      "archiveSha256": "334090724580e5ea51d47a4a1dbf631779b7b83e8ea7f83a563c6e7090312910"
+    },
+    {
       "key": "shadow_dragon_clg",
       "title": "悼影圣龙挑战",
-      "version": 2,
+      "version": 3,
       "minSchemaVersion": 1,
       "activityId": 527001,
       "enabled": true,
-      "archivePath": "packs/shadow_dragon_clg-v2.zip",
-      "size": 16948,
-      "sha256": "2d076e016c50426c7cfeb334e52e78df28b75d503fc7e3ca4df40ff5e319aff8",
-      "archiveSha256": "70aa9c976e3813b6931ea3347617824c847a2f2f300e35f9e00a74e83e4a0d06"
+      "archivePath": "packs/shadow_dragon_clg-v3.zip",
+      "size": 16908,
+      "sha256": "f391ad6d55bc605e3789dfcb3c32e818da9ee9684cba54aaec1fef2770ff1674",
+      "archiveSha256": "d4898f0192f6c05d3786ea26423f846439ce617d80b9b97e92542b23875d3899"
     }
   ],
   "publicKey": "03f897f00cb3df8dbfdc5720c1d574284acec616805afa9df191c058b76e29b78b",
-  "signature": "fc02cb60c23a1cbbf04bcb0b8bb45613e9667fb22ced42018f543db56a80397a65b01c800c31a451172b854744e447626d6a9a00a056a9f7cd5495f9d63f3609"
+  "signature": "0886419612e46259ec2a3eabf858e8920dc0b3ac6359043b102b55c328ee9372564eb09d2410f63f372f7015a05201b35f02559b2940a5925fa0a1e7b6b7a28f"
 }
