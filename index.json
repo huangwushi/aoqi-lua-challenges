@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T10:49:21.191285Z",
+  "generatedAt": "2026-12-24T12:07:09.220885Z",
   "packs": [
     {
       "key": "growing_frenzy_dragon",
@@ -17,16 +17,16 @@
     {
       "key": "shadow_dragon_clg",
       "title": "悼影圣龙挑战",
-      "version": 1,
+      "version": 2,
       "minSchemaVersion": 1,
       "activityId": 527001,
       "enabled": true,
-      "archivePath": "packs/shadow_dragon_clg-v1.zip",
+      "archivePath": "packs/shadow_dragon_clg-v2.zip",
       "size": 16948,
-      "sha256": "98f68f5d81991060396300b01489f3efaae671aa62315d55debb5c92ad4863b0",
-      "archiveSha256": "bd9b4699839d254b7463b496545d14d82c974545ef5209acd00659f1a0309fda"
+      "sha256": "2d076e016c50426c7cfeb334e52e78df28b75d503fc7e3ca4df40ff5e319aff8",
+      "archiveSha256": "70aa9c976e3813b6931ea3347617824c847a2f2f300e35f9e00a74e83e4a0d06"
     }
   ],
   "publicKey": "03f897f00cb3df8dbfdc5720c1d574284acec616805afa9df191c058b76e29b78b",
-  "signature": "e4375e436075599552eb3a1373cde18aa33c8b705be47a5a76afd3c57069abb45a5e6876d3c32030caff5bed97503b1799e17d20e8e2b0e3f61ea452a7a6cfc7"
+  "signature": "fc02cb60c23a1cbbf04bcb0b8bb45613e9667fb22ced42018f543db56a80397a65b01c800c31a451172b854744e447626d6a9a00a056a9f7cd5495f9d63f3609"
 }
