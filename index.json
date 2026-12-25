@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T16:20:13.440380Z",
+  "generatedAt": "2026-12-25T01:15:42.967684Z",
   "packs": [
     {
       "key": "growing_frenzy_dragon",
@@ -13,6 +13,18 @@
       "size": 16136,
       "sha256": "a56ebf778351f18404b49061550edf177da7a30a65e6f0970ee2e8af30a80c94",
       "archiveSha256": "1f584c38ac10497303bec0664a63afe11d81a75fbd25829fed012f38fd655401"
+    },
+    {
+      "key": "nameless_clg",
+      "title": "灭龙死骑·无名",
+      "version": 1,
+      "minSchemaVersion": 1,
+      "activityId": 636001,
+      "enabled": true,
+      "archivePath": "packs/nameless_clg-v1.zip",
+      "size": 15283,
+      "sha256": "d16bd0b536d3e3e397e6a62c02fc332e51fd0c138f3349cca184a8d803d532c5",
+      "archiveSha256": "6a48855923d0ad527cbead35d6684a00aaf38baa56f452aa280c5192910c7f74"
     },
     {
       "key": "origin_god_dragon_clg",
@@ -52,5 +64,5 @@
     }
   ],
   "publicKey": "03f897f00cb3df8dbfdc5720c1d574284acec616805afa9df191c058b76e29b78b",
-  "signature": "fcf58e8cdd32ea4eea1c25207743cc3e794515c125a2ac391dc8964309414be860b8875e2c955867da84ea0b226401f0aa2c78e62bfa0e9bbc4bbb8cefad415a"
+  "signature": "fe24cb0a6736574e7a68e95ce2c76263563edc0bf37a31d9b07e6e100321a0293c65f858449c8b16fd352561555b9bca5721e68826c98cd929a1e7b12b1cfa46"
 }
