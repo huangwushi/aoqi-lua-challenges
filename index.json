@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T06:02:20.565674Z",
+  "generatedAt": "2026-12-25T08:40:40.414721Z",
   "packs": [
     {
       "key": "growing_frenzy_dragon",
@@ -37,6 +37,18 @@
       "size": 16438,
       "sha256": "d4d77a8d300a5f6b1c113241b264a17284d91beabe3f1df14275bddaeb8f5dc5",
       "archiveSha256": "cf79867cd26e6fd6f3064ff4806e3a04595e451837e0e5a96484e674f938836b"
+    },
+    {
+      "key": "origin_king_ashless_clg",
+      "title": "炽渊王者·无烬",
+      "version": 1,
+      "minSchemaVersion": 1,
+      "activityId": 123019,
+      "enabled": true,
+      "archivePath": "packs/origin_king_ashless_clg-v1.zip",
+      "size": 10623,
+      "sha256": "abfbde2d771f546a699752da2de43bb258201f0fc1ee88d190a8352d03fb71d6",
+      "archiveSha256": "27e8646efaf5c800d046a91d832ca072fadc3d4220f2c6db4d014b6163219523"
     },
     {
       "key": "origin_king_order_clg",
@@ -76,5 +88,5 @@
     }
   ],
   "publicKey": "03f897f00cb3df8dbfdc5720c1d574284acec616805afa9df191c058b76e29b78b",
-  "signature": "0b731b0d2034376611062ab27d753793b5b27b5f29c11ae7f895549740be03591979a1d4cedba017ae6648e03f52723aa03619ab9ec019976cdf4a97a83c6b82"
+  "signature": "0f556b40f91154dbcae7812e777e1504b4f5c65e698e5d07e763ba818a8c481668e88b60a445e5de363b97748c750f5f68e9b36ab7083ea9ef2a4963372bbb29"
 }
