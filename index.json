@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T05:45:25.322545Z",
+  "generatedAt": "2026-12-25T06:02:20.565674Z",
   "packs": [
     {
       "key": "growing_frenzy_dragon",
@@ -53,14 +53,14 @@
     {
       "key": "origin_summon_ji_clg",
       "title": "御世归一·极",
-      "version": 2,
+      "version": 3,
       "minSchemaVersion": 1,
       "activityId": 629002,
       "enabled": true,
-      "archivePath": "packs/origin_summon_ji_clg-v2.zip",
-      "size": 15784,
-      "sha256": "dff4c838cf7a66c906cd3211c27eca686393750fe1762ed276df084364d520cf",
-      "archiveSha256": "be8ac1ff16a8d73ae3f07898771d381b243d28da954637399badbefa005d24c7"
+      "archivePath": "packs/origin_summon_ji_clg-v3.zip",
+      "size": 14665,
+      "sha256": "a824ec53c14d02cc57d264433f637f5f3e269a465baf1c930a5c3e3a3cbca4ac",
+      "archiveSha256": "fa0dbccd475d4922996f6038e0dfb2d7aa822477d13dba58e7b525039c0cb89e"
     },
     {
       "key": "shadow_dragon_clg",
@@ -76,5 +76,5 @@
     }
   ],
   "publicKey": "03f897f00cb3df8dbfdc5720c1d574284acec616805afa9df191c058b76e29b78b",
-  "signature": "1937ab4913a2c7dfac5543c3b22e144ec9fe61fa451b775683d82d1bd1f3c4614691473c71fa2f3907a2a08421cddecc7926e34362cdc931a60aadc44de7065e"
+  "signature": "0b731b0d2034376611062ab27d753793b5b27b5f29c11ae7f895549740be03591979a1d4cedba017ae6648e03f52723aa03619ab9ec019976cdf4a97a83c6b82"
 }
