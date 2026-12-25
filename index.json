@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T01:15:42.967684Z",
+  "generatedAt": "2026-12-25T05:39:51.288012Z",
   "packs": [
     {
       "key": "growing_frenzy_dragon",
@@ -51,6 +51,18 @@
       "archiveSha256": "334090724580e5ea51d47a4a1dbf631779b7b83e8ea7f83a563c6e7090312910"
     },
     {
+      "key": "origin_summon_ji_clg",
+      "title": "御世归一·极",
+      "version": 1,
+      "minSchemaVersion": 1,
+      "activityId": 629002,
+      "enabled": true,
+      "archivePath": "packs/origin_summon_ji_clg-v1.zip",
+      "size": 15745,
+      "sha256": "3f6a432cc1b5f80b9889b08696a4b9e75a900973d48b3e46d3ca3282515f1439",
+      "archiveSha256": "327cacc881a8d0031c56bc911bd06e61589291329521b3a41c447a2e0c71f69b"
+    },
+    {
       "key": "shadow_dragon_clg",
       "title": "悼影圣龙挑战",
       "version": 3,
@@ -64,5 +76,5 @@
     }
   ],
   "publicKey": "03f897f00cb3df8dbfdc5720c1d574284acec616805afa9df191c058b76e29b78b",
-  "signature": "fe24cb0a6736574e7a68e95ce2c76263563edc0bf37a31d9b07e6e100321a0293c65f858449c8b16fd352561555b9bca5721e68826c98cd929a1e7b12b1cfa46"
+  "signature": "84ea98cb40732a78b39c6957dac9caee889d4d447dfeb37f91736d0683177ed93384db80402b45dadf2ab5a62697b8a74d09bb09496ac863c94037a7e1520f63"
 }
