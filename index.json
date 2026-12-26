@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T05:51:48.083247Z",
+  "generatedAt": "2026-12-26T05:52:59.350437Z",
   "packs": [
     {
       "key": "angel_power",
@@ -305,14 +305,14 @@
     {
       "key": "divine_fu_yao_clg",
       "title": "神曜虚无·伏妖",
-      "version": 1,
+      "version": 2,
       "minSchemaVersion": 1,
       "activityId": 502001,
       "enabled": true,
-      "archivePath": "packs/divine_fu_yao_clg-v1.zip",
-      "size": 4866,
-      "sha256": "21d9af60dcda6ade4b5bce86badf979a40d1e6e6bdd59fbd6bd7aa80c970aa47",
-      "archiveSha256": "7b8426c88c36eb468161ec85304726682932f606320be92fd7ae2e221c37dfb0"
+      "archivePath": "packs/divine_fu_yao_clg-v2.zip",
+      "size": 5051,
+      "sha256": "0a1513f9f521efd3d917ae4a5de30e611fa442b7d339e9fe09c2afa7703d32a3",
+      "archiveSha256": "e0c2f09aa8364e4464bb65e5dff72a665391e273347df8797e02bdb54a72cb41"
     },
     {
       "key": "divine_gasiri",
@@ -1761,5 +1761,5 @@
     "sha256": "52b59a15302791329ad5218fe61873b29a4aea5bfe794710017fcc4804715cdc"
   },
   "publicKey": "03f897f00cb3df8dbfdc5720c1d574284acec616805afa9df191c058b76e29b78b",
-  "signature": "11c5334d42e9198447cfbd9fee2a745bed50c032937c2be7358110afc2c9abc7503bada5473f4029f5e5ce5935edc18b525bafb6ef95148b42027137b53ec0e5"
+  "signature": "c63f1447c8865c35b8d45d5a9cce42eca2953b881bdb13760fcde9ab611b7d6d3e73b22f588d78747828ee51627359685a5876c2412d13bd1d4dfc3c53131f26"
 }
