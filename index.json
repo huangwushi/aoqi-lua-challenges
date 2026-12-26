@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T08:45:40.111533Z",
+  "generatedAt": "2026-12-26T01:48:01.550005Z",
   "packs": [
     {
       "key": "growing_frenzy_dragon",
@@ -46,9 +46,9 @@
       "activityId": 123019,
       "enabled": true,
       "archivePath": "packs/origin_king_ashless_clg-v2.zip",
-      "size": 10080,
-      "sha256": "53a5aa2c534635df1c0e30a9b7826bb7bb90b160773e07c13049a69c9d3a647e",
-      "archiveSha256": "ff117432d6dedbf55f73786015a03e0ab50794789bd6536a1abdda70824f91ac"
+      "size": 9987,
+      "sha256": "15870acd71b8f20c40e9d7133e551f67efe491b9a59709b3281af1ee80e04426",
+      "archiveSha256": "f93dc4c187d8d61b7b750ff9bea228533e1fe39b9886e101d8498db6446f3eb3"
     },
     {
       "key": "origin_king_order_clg",
@@ -70,9 +70,9 @@
       "activityId": 629002,
       "enabled": true,
       "archivePath": "packs/origin_summon_ji_clg-v3.zip",
-      "size": 14665,
-      "sha256": "a824ec53c14d02cc57d264433f637f5f3e269a465baf1c930a5c3e3a3cbca4ac",
-      "archiveSha256": "fa0dbccd475d4922996f6038e0dfb2d7aa822477d13dba58e7b525039c0cb89e"
+      "size": 15068,
+      "sha256": "c4e1b3c8533f286a6abb8511ec63fd68bd4b552ebb46bad7b1649a6e4f423f38",
+      "archiveSha256": "834c975833420bf1148d75c8e8a40c9b53f1980fa620987dae665624a65107d5"
     },
     {
       "key": "shadow_dragon_clg",
@@ -87,6 +87,11 @@
       "archiveSha256": "d4898f0192f6c05d3786ea26423f846439ce617d80b9b97e92542b23875d3899"
     }
   ],
+  "uiKit": {
+    "path": "shared/ui_kit.lua",
+    "size": 28316,
+    "sha256": "8dfd108eaab94a15c5323ffe68bfa4bbfdf9c68d51cf38eae47e8d6aa5476b8c"
+  },
   "publicKey": "03f897f00cb3df8dbfdc5720c1d574284acec616805afa9df191c058b76e29b78b",
-  "signature": "9b36e2f86fa501005f2b7139f0e0b1b1d4a8dc7ef6d98974d7bb8fc4b88e61a15f9ea2f8a054aad37f4ce8a36ccddea792e9a0822571822b77a30044338b05d2"
+  "signature": "ac0a8a7f0d81973c7b24a8eaf04378401560ebfd538bac9c4a04f7a265d0bab23fb337b86cd8b937698cd1a25985c64301d14c1eca1dbdca11df8b5abaa97c25"
 }
