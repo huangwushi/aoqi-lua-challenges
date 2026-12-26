@@ -1066,7 +1066,7 @@ function Trial.match(s, args, ctx, route, extra)
   return s, { matched = true, outcome = p }
 end
 
-function Trial.result(s, args, win, pass, metrics, title)
+function Trial.result(s, args, win, pass, metrics, title, unconfirmed)
   local p = args.outcome
   if p.retreated or p.pushMissing then
     s.pending = nil
@@ -1079,6 +1079,7 @@ function Trial.result(s, args, win, pass, metrics, title)
     stageId = args.stageId, isWin = win == true, isPass = pass == true,
     title = title or (pass and "挑战成功" or "挑战未通过"),
     metrics = metrics, changeSetId = p.changeSetId, hasPendingDecision = s.pending ~= nil,
+    unconfirmed = unconfirmed == true or (s.interrupted == true and win == true and not pass and not s.pending),
   }
 end
 
@@ -1176,6 +1177,19 @@ function Trial.stopOnPass(s, args)
   return s, { stopGoalMet = s.interrupted == true or args.result.isPass == true }
 end
 
+-- 与宿主 activityGameResultKey 保持一致。各玩法只传本局协议规定的结果字段。
+function Trial.gameResultKey(client, server, values)
+  local key = 0
+  for _, value in ipairs(values) do
+    if value % 2 == 0 then
+      key = key + ((server ~ client) + value) * 5381
+    else
+      key = key + (client + value) * 31
+    end
+  end
+  return key
+end
+
 local trialElements = { ["草"] = 1, ["水"] = 2, ["火"] = 3, ["光"] = 4, ["暗"] = 5, ["空"] = 6, ["创"] = 7, ["源"] = 8 }
 
 function Trial.allCondition(t, id)
@@ -1185,11 +1199,16 @@ function Trial.allCondition(t, id)
   local group = Trial.get(t.formation_all_validator, n)
   local tests = {}
   for kind, value in group.validator:gmatch("(%a+)%$([^&|]+)") do
-    if kind == "RaceType" then
+    if kind == "Race" then
+      local race = tonumber(value)
+      tests[#tests + 1] = function(p) return p.raceId == race end
+    elseif kind == "RaceType" then
       local element = assert(trialElements[value], "未知试炼属性")
       tests[#tests + 1] = function(p) return p.baseElementId == element end
     elseif kind == "Job" then
       tests[#tests + 1] = function(p) return aoqi.util.has(p.jobs, value) end
+    elseif kind == "Signs" then
+      tests[#tests + 1] = function(p) return aoqi.util.has(p.signs, value) end
     elseif kind == "Gender" then
       local gender = tonumber(value)
       tests[#tests + 1] = function(p) return p.genderId == gender end
@@ -1198,17 +1217,621 @@ function Trial.allCondition(t, id)
     end
   end
   local all = group.count == 0 and group.compareType == "小于等于"
+  local desc = group.desc or row.desc
   return function(form)
     local count = 0
     for _, seat in ipairs(form.seats) do
       if not all or seat.petId ~= (form.extParams or {}).summonedPetId then
         local ok = false
         for _, match in ipairs(tests) do if match(seat) then ok = true break end end
-        if ok then count = count + 1 elseif all then return group.desc end
+        if ok then count = count + 1 elseif all then return desc end
       end
     end
-    if not all and count < group.count then return group.desc end
+    if group.compareType == "等于" and count ~= group.count then return desc end
+    if not all and count < group.count then return desc end
   end
+end
+
+-- TLCExchangeView 按 118/1 返回的顺序展示商品。计数只来自读回，配置的 0 表示不限购。
+-- 两张表按 challengeId 和商品 id 寻址，与 timed_challenge.exchangeId 无关。
+function Trial.withTimedExchange(base, options)
+  local M = merge(base)
+  local shop, offers, tabs
+  local route = "timedChallengeExchange"
+  local function day(ctx) return (ctx.gameTimeMs + 10800000) // 86400000 end
+
+  local function window(row)
+    if row.openTimeType == 1 then
+      -- 对应开服第 1 天的 05:00，relativeEndDay 为持续天数。
+      local offset = (row.relativeOpenDay - 1) * 86400000
+      local finish = offset + row.relativeEndDay * 86400000
+      return function(ctx)
+        if not ctx.activityStartMs then return false end
+        local elapsed = ctx.gameTimeMs - ctx.activityStartMs
+        return elapsed >= offset and elapsed < finish
+      end, "开服第 " .. row.relativeOpenDay .. " 天起，持续 " .. row.relativeEndDay .. " 天"
+    elseif row.openTimeType == 2 then
+      local first, last = Trial.timeMs(row.absoluteOpenDay), Trial.timeMs(row.absoluteEndDay)
+      return function(ctx) return ctx.gameTimeMs >= first and ctx.gameTimeMs < last end,
+        "截至 " .. row.absoluteEndDay:sub(1, 16):gsub("T", " ")
+    end
+    return function() return true end
+  end
+
+  function M.init(ctx)
+    local s = base.init(ctx)
+    local cfg = Trial.get(ctx.tables.timed_challenge_exchange_open, ctx.activityId)
+    shop = nil
+    if not cfg then return s end
+    shop, offers = { name = cfg.name:gsub("挑战$", "兑换"), desc = cfg.desc }, {}
+    shop.open, shop.period = window(cfg)
+    tabs = { { id = 1, label = cfg.name:gsub("兑换$", "挑战") }, { id = 2, label = shop.name } }
+    for _, row in pairs(ctx.tables.timed_challenge_exchange) do
+      if row.challengeId == ctx.activityId then
+        local kind, id, amount = row.cost:match("^(%d+):(%d+):(%d+)$")
+        local premium = kind == "105" and "钻石" or kind == "204" and "神钻" or nil
+        local key = kind .. ":" .. id
+        local item = { cfg = row, price = tonumber(amount), currency = key, premium = premium,
+          unit = premium or assert(options.costNames[key], "缺少限时兑换材料名称 " .. key),
+          rewards = aoqi.util.split(row.gain, "#") }
+        item.open, item.period = window(row)
+        offers[row.id] = item
+      end
+    end
+    return s
+  end
+
+  local function canEnter(s, ctx)
+    return shop and not s.pending and shop.open(ctx) and (not options.canOpen or options.canOpen(s, ctx))
+  end
+
+  function M.detailRequests(s, info, ctx)
+    local requests = base.detailRequests and base.detailRequests(s, info, ctx) or {}
+    if not s.timedExchange then return requests end
+    return merge(requests, { timedChallengeExchangeInfo = { challengeId = ctx.activityId } })
+  end
+
+  local function entry(x, id)
+    for _, record in ipairs(x.items) do
+      if record.exchangeId == id then return record end
+    end
+  end
+
+  local function cap(item, r)
+    local daily, total = item.cfg.dailyTimes, item.cfg.totalTimes
+    return math.max(0, math.min(99, daily > 0 and daily - r.daily or 99, total > 0 and total - r.total or 99))
+  end
+
+  function M.onServerInfo(s, info, ctx)
+    local x = s.timedExchange
+    s = base.onServerInfo(s, info, ctx)
+    if not x then return s end
+    local reply = info.details and info.details.timedChallengeExchangeInfo
+    s.timedExchange, x.items, x.day = x, {}, reply and day(ctx)
+    local first, selected
+    for _, data in ipairs(reply and reply.infoList or {}) do
+      -- 118 把 0 作为有效的商品编号，省略的默认标量按原版 protobuf 的 0 读取。
+      local id = data.exchangeId or 0
+      local item = offers[id]
+      if item then
+        local row = { exchangeId = id, daily = data.dailyTimes or 0, total = data.totalTimes or 0 }
+        x.items[#x.items + 1] = row
+        if item.open(ctx) then
+          first = first or row
+          if id == x.selected then selected = row end
+        end
+      end
+    end
+    local row = selected or first
+    x.selected = row and row.exchangeId
+    x.count = selected and math.max(1, math.min(x.count, cap(offers[x.selected], row))) or 1
+    return s
+  end
+
+  local function limits(item, r)
+    local daily, total = item.cfg.dailyTimes, item.cfg.totalTimes
+    local lines = {}
+    if daily > 0 then lines[#lines + 1] = "今日已兑 " .. r.daily .. "/" .. daily end
+    if total > 0 then lines[#lines + 1] = "累计已兑 " .. r.total .. "/" .. total end
+    if #lines == 0 then lines[1] = "不限购 · 已兑 " .. r.total end
+    if item.period then lines[#lines + 1] = item.period end
+    return table.concat(lines, "\n")
+  end
+
+  local function checkout(x, item, record, panel)
+    local max, n = cap(item, record), x.count
+    if max == 0 then
+      return ui.primaryAction("已达兑换上限", "timedExchangeBuy", { enabled = false, icon = "none" })
+    end
+    local function step(delta)
+      return Kit.button((delta > 0 and "+" or "") .. delta, {
+        actionId = "timedExchangeCount", payload = { id = x.selected, delta = delta },
+      }, { enabled = delta > 0 and n < max or delta < 0 and n > 1 })
+    end
+    local sum = item.price * n
+    local cost = sum == 0 and "免费" or "花费 " .. sum .. " " .. item.unit .. "，"
+    local message = cost .. "兑换「" .. item.cfg.name .. "」" .. n .. " 份"
+    panel[#panel + 1] = Kit.wrap({ step(-10), step(-1), Kit.badge(n .. " 份"), step(1), step(10) })
+    panel[#panel + 1] = Kit.text(message)
+    if not item.premium and sum > 0 then panel[#panel + 1] = Kit.itemCell({ item.currency .. ":" .. sum }) end
+    if n > 1 then
+      local rewards = {}
+      for i, reward in ipairs(item.rewards) do
+        -- 精灵等四段奖励的第三段是等级，只有最后一段为数量。
+        rewards[i] = reward:gsub("(%d+)$", function(amount) return tostring(tonumber(amount) * n) end)
+      end
+      panel[#panel + 1] = Kit.text("合计获得", { style = "caption" })
+      panel[#panel + 1] = Kit.itemCell(rewards)
+    end
+    return ui.primaryAction("确认兑换", "timedExchangeBuy", {
+      icon = "none", confirmTitle = item.premium and "确认消耗" .. item.premium or shop.name,
+      confirmMessage = message .. "？", payload = { id = x.selected, day = x.day, times = n, total = sum,
+        cost = item.cfg.cost, bought = record.total, daily = record.daily },
+    })
+  end
+
+  local function exchangeView(x, ctx)
+    local panel, cells, primary = {}, {}
+    if not shop.open(ctx) then
+      panel[1] = ui.bannerAlert("当前不在兑换开放时间内。", "info")
+    elseif x.day ~= day(ctx) or x.order then
+      panel[1] = ui.bannerAlert(x.order and "兑换结果待核对，请刷新。" or "请刷新今日兑换次数。", "info")
+      primary = ui.primaryAction("刷新兑换", "timedExchangeReload", { icon = "none" })
+    else
+      local selected
+      for _, r in ipairs(x.items) do
+        local item = offers[r.exchangeId]
+        if item.open(ctx) then
+          if x.selected == r.exchangeId then selected = r end
+          cells[#cells + 1] = Kit.card(Kit.col({
+            Kit.text(item.cfg.name, { weight = "bold" }), Kit.itemCell(item.rewards),
+            Kit.text(item.price == 0 and "免费" or item.price .. " " .. item.unit .. " / 份",
+              { color = item.premium and "warning" or "ink" }),
+            Kit.text(limits(item, r), { style = "caption" }),
+          }, { gap = "xs" }), {
+            padding = "sm", selected = x.selected == r.exchangeId,
+            onTap = { actionId = "timedExchangeSelect", payload = { id = r.exchangeId } },
+          })
+        end
+      end
+      if #cells == 0 then
+        panel[1] = ui.bannerAlert("当前暂无可兑换的商品。", "info")
+      else
+        local content = { Kit.grid(cells, { columns = 3, minColumnWidth = 114 }) }
+        if selected then primary = checkout(x, offers[x.selected], selected, content) end
+        panel[1] = Kit.uiBox("timedExchange", Kit.col(content))
+      end
+    end
+    return {
+      schemaVersion = 1,
+      header = { subtitle = shop.period, ruleSections = { { title = shop.name, body = shop.desc } } },
+      navigation = { stageLayout = "none", modes = tabs, selectedModeId = 2, selectModeActionId = "timedExchangeTab" },
+      stagePanel = panel, playerFormation = { mode = "hidden" }, enemyView = { visible = false },
+      footer = { primaryAction = primary, farmPolicy = { enabled = false } },
+    }
+  end
+
+  function M.view(s, args, ctx)
+    if s.timedExchange then return exchangeView(s.timedExchange, ctx) end
+    local page = base.view(s, args, ctx)
+    if canEnter(s, ctx) and not page.footer.pendingDecision then
+      local nav = page.navigation
+      if nav.modes and #nav.modes > 0 then
+        local buttons = page.footer.secondaryActions or {}
+        buttons[#buttons + 1] = ui.secondaryAction(shop.name, "timedExchangeTab", { payload = { id = 2 } })
+        page.footer.secondaryActions = buttons
+      else
+        nav.modes, nav.selectedModeId, nav.selectModeActionId = tabs, 1, "timedExchangeTab"
+      end
+    end
+    return page
+  end
+
+  function M.checkFormation(s, args, ctx)
+    if s.timedExchange then return Trial.check(nil, nil, "请先返回挑战。") end
+    return base.checkFormation(s, args, ctx)
+  end
+
+  function M.onAction(s, args, ctx)
+    local x, a, p = s.timedExchange, args.actionId, args.payload or {}
+    if a == "timedExchangeTab" then
+      if p.id == 2 and not x and canEnter(s, ctx) then
+        s.timedExchange = { items = {}, count = 1 }
+        return s, { effect = "reload" }
+      elseif p.id == 1 and x and not x.order then
+        s.timedExchange = nil
+      end
+      return s, nil
+    end
+    if not x then return base.onAction(s, args, ctx) end
+    if a == "timedExchangeReload" then return s, { effect = "reload" } end
+    if x.order or x.day ~= day(ctx) or not canEnter(s, ctx) then return s, nil end
+    local item, r = offers[p.id], entry(x, p.id)
+    if not r or not item.open(ctx) then return s, nil end
+    local max = cap(item, r)
+    if a == "timedExchangeSelect" then
+      x.selected, x.count = p.id, 1
+    elseif p.id == x.selected and max > 0 then
+      if a == "timedExchangeCount" and (p.delta == 1 or p.delta == -1 or p.delta == 10 or p.delta == -10) then
+        x.count = aoqi.util.clamp(x.count + p.delta, 1, max)
+      elseif a == "timedExchangeBuy" and p.times == x.count and p.times <= max and p.day == x.day
+        and p.cost == item.cfg.cost and p.total == x.count * item.price and p.bought == r.total and p.daily == r.daily then
+        x.order = { id = x.selected, times = x.count, daily = r.daily, total = r.total, day = x.day }
+        return s, fx.mutate("timedExchange", route, { challengeId = ctx.activityId, exchangeId = x.selected, times = x.count },
+          { refreshMaterials = true, feedbackTitle = "兑换成功" })
+      end
+    end
+    return s, nil
+  end
+
+  -- 118/2 不回传 challengeId。用在途请求绑定商品和原计数，再对照独立回读的 118/1。
+  local function matches(x, args, ctx)
+    local order, req, ack = x and x.order, args.effect.request, args.ack
+    if not order or args.effect.route ~= route or args.effect.kind ~= "timedExchange" or req.challengeId ~= ctx.activityId
+      or req.exchangeId ~= order.id or req.times ~= order.times or (ack.exchangeId or 0) ~= order.id
+      or (ack.changeSetId or 0) <= 0 or ack.totalTimes ~= order.total + order.times then return false end
+    local daily = ack.dailyTimes or 0
+    return daily == order.daily + order.times or daily == 0 and order.daily == 0 and offers[order.id].cfg.dailyTimes == 0
+  end
+
+  function M.checkMutateAck(s, args, ctx)
+    if args.effect.kind == "timedExchange" or args.effect.route == route then
+      return s, { ok = matches(s.timedExchange, args, ctx) }
+    end
+    return base.checkMutateAck(s, args, ctx)
+  end
+
+  function M.verifyReload(s, args, ctx)
+    if args.effect.kind ~= "timedExchange" and args.effect.route ~= route then
+      return base.verifyReload(s, args, ctx)
+    end
+    local x, ack = s.timedExchange, args.ack
+    if not matches(x, args, ctx) then return s, { verified = false } end
+    local r = entry(x, x.order.id)
+    local ok = r ~= nil and r.total == ack.totalTimes and x.day == day(ctx)
+      and r.daily == (x.day == x.order.day and (ack.dailyTimes or 0) or 0)
+    if ok then x.order, x.count = nil, 1 end
+    return s, { verified = ok }
+  end
+
+  return M
+end
+
+-- 九宫格自选阵容。名单只在 onRoster 更新时建索引，账号状态只保存选中的实例号。
+function Trial.nineRoster(args)
+  local byId = {}
+  for _, pet in ipairs(args.pets) do byId[pet.petId] = pet end
+  return { pets = args.pets, byId = byId }
+end
+
+local function member(roster, guest, id)
+  if guest and guest.creepsId == id then return guest end
+  return roster.byId[id]
+end
+
+function Trial.ninePanel(s, roster, guest, panel)
+  if not guest then
+    panel[#panel + 1] = ui.choiceChips("lineup", "出战方式", {
+      { id = 1, label = "当前阵容" }, { id = 2, label = "自选九宫格" },
+    }, { s.slots and 2 or 1 }, "lineup")
+  end
+  if not s.slots then return end
+  local positions = {}
+  for pos, id in ipairs(s.slots) do
+    local pet = member(roster, guest, id)
+    positions[pos] = { id = pos, label = pos .. " · " .. (pet and (pet.name or pet.creepsName) or "空位") }
+  end
+  panel[#panel + 1] = ui.choiceChips("seat", "自选阵容 · 最多九只", positions, { s.seat }, "seat")
+  panel[#panel + 1] = ui.modalPickerTrigger("place", "设置 " .. s.seat .. " 号位精灵", "place")
+end
+
+function Trial.nineAction(s, args, roster, guest, locked)
+  local a, p = args.actionId, args.payload or {}
+  if a == "lineup" and not guest then
+    if p.id == 1 then
+      s.slots = nil
+    elseif p.id == 2 and not s.slots then
+      s.seat, s.slots = 1, { 0, 0, 0, 0, 0, 0, 0, 0, 0 }
+      for _, seat in ipairs(args.formation and args.formation.seats or {}) do
+        if roster.byId[seat.petId] and not Trial.get(locked, seat.raceId) then s.slots[seat.seat] = seat.petId end
+      end
+    end
+  elseif s.slots then
+    if a == "seat" and s.slots[p.id] then
+      s.seat = p.id
+    elseif a == "place" then
+      local options = { { id = 0, label = "清空该站位" } }
+      if guest then options[2] = { id = guest.creepsId, label = "助战 · " .. guest.creepsName } end
+      for _, pet in ipairs(roster.pets) do
+        if not Trial.get(locked, pet.raceId) and not (guest and guest.raceId == pet.raceId) then
+          options[#options + 1] = { id = pet.petId, label = pet.name, subtitle = "等级 " .. pet.level }
+        end
+      end
+      return fx.openPicker("options", "设置 " .. s.seat .. " 号位", "assign", { options = options })
+    elseif a == "assign" and p.selected and #p.selected == 1 then
+      local id = p.selected[1]
+      local pet = member(roster, guest, id)
+      if id ~= 0 and (not pet or Trial.get(locked, pet.raceId)) then return nil end
+      if id ~= 0 then
+        for i, other in ipairs(s.slots) do
+          if other == id then s.slots[i] = s.slots[s.seat] break end
+        end
+      end
+      s.slots[s.seat] = id
+    end
+  end
+  return nil
+end
+
+function Trial.nineCheck(s, roster, guest, locked, element)
+  local seen, any, supported, matches = {}, false, false, false
+  for _, id in ipairs(s.slots) do
+    if id ~= 0 then
+      local pet = member(roster, guest, id)
+      if not pet or Trial.get(locked, pet.raceId) then return "阵容中有不可用的精灵，请重新选择。" end
+      if seen[pet.raceId] then return "同种精灵只能上阵一只。" end
+      seen[pet.raceId], any = true, true
+      if pet == guest then supported = true end
+      if element and aoqi.util.has(pet.elements, element) then matches = true end
+    end
+  end
+  if guest and not supported then return "请上阵本关助战精灵 " .. guest.creepsName .. "。" end
+  if not any then return "请先在准备中选择出战精灵。" end
+  if element and not matches then return "至少上阵一只" .. element .. "属性精灵。" end
+end
+
+function Trial.nineForm(s, formId, form)
+  local ext = form and form.extParams or {}
+  local links = {}
+  if contains(s.slots, ext.summonMasterPetId) and contains(s.slots, ext.summonedPetId) then
+    links.summonMasterPetId, links.summonedPetId = ext.summonMasterPetId, ext.summonedPetId
+  end
+  return { formId = formId, pos = s.slots, extParams = links }
+end
+
+-- 固定助战不占玩家名额，也不能被选作移动或替换的目标。
+function Trial.fixedSeatPanel(s, roster, guest, panel)
+  local seats = {}
+  for i, id in ipairs(s.slots) do
+    if i ~= guest.posId then
+      local pet = roster.byId[id]
+      seats[#seats + 1] = { id = i, label = i .. " · " .. (pet and pet.name or "空位") }
+    end
+  end
+  panel[#panel + 1] = ui.choiceChips("seat", "自选阵容 · 最多五只", seats, { s.seat }, "seat")
+  panel[#panel + 1] = ui.modalPickerTrigger("place", "设置 " .. s.seat .. " 号位精灵", "place")
+end
+
+function Trial.editFixedSeats(s, args, roster, guest)
+  if args.actionId == "seat" and args.payload.id == guest.posId then return nil end
+  local effect = Trial.nineAction(s, args, roster, nil, { [tostring(guest.raceId)] = true })
+  if s.slots then
+    s.slots[guest.posId] = guest.creepsId
+    if s.seat == guest.posId then s.seat = guest.posId == 1 and 2 or 1 end
+  end
+  return effect
+end
+
+-- PetVerifyBuffExtension (115)。这四个验证计划都只验一个种族的一只背包实例。
+-- 保留原玩法的布阵、战斗和其它写操作，只在这里处理独立的验证进度和回执。
+function Trial.withPetVerify(base, activityTable, targetName)
+  local M = merge(base)
+  local planId, raceId, starRows, levels, rule
+  local candidates, byId = {}, {}
+
+  local function plain(text)
+    return text:gsub("<.->", ""):gsub("%%%%", "%%")
+  end
+
+  function M.init(ctx)
+    local s = base.init(ctx)
+    local t = ctx.tables
+    local activity = Trial.get(t[activityTable], ctx.activityId)
+    planId = activity and (activity.petVerifyPlanId or activity.buffPlanId)
+    if not planId then return s end
+    local plan = Trial.get(t.verify_plan, planId)
+    raceId = plan and tonumber(plan.validator)
+    assert(raceId and plan.type == "星级", "精灵验证计划与单种族星级规则不符")
+    starRows = t.pet_awaken_rare
+    levels = Trial.list(Trial.get(t.verify_buff, plan.buffPlanId), "target")
+    local lines = {
+      "从背包选择一只" .. targetName .. "，按觉醒星数验证，无需上阵。只有超过已验证的最高星数才能提交。"
+    }
+    for _, row in ipairs(levels) do
+      row.effect = plain(row.name) .. "，" .. plain(row.des)
+      lines[#lines + 1] = row.target .. " 星 · 鼓舞 " .. row.level .. " 级\n" .. row.effect .. " · 参考战力 " .. row.zdl
+    end
+    rule = { title = "精灵验证与战斗鼓舞", body = table.concat(lines, "\n\n") }
+    return s
+  end
+
+  function M.detailRequests(s, info, ctx)
+    local requests = base.detailRequests and base.detailRequests(s, info, ctx) or {}
+    if not planId then return requests end
+    return merge(requests, { challengePetVerifyInfo = { planId = planId } })
+  end
+
+  local function levelAt(value)
+    if value == nil then return end
+    for i = #levels, 1, -1 do
+      if levels[i].target <= value then return levels[i] end
+    end
+  end
+
+  function M.onRoster(s, args, ctx)
+    if base.onRoster then s = base.onRoster(s, args, ctx) end
+    candidates, byId, s.verifyPicking = {}, {}, nil
+    for _, pet in ipairs(args.pets) do
+      if pet.raceId == raceId then
+        local rare = Trial.get(starRows, pet.awaken)
+        if rare then
+          local entry = { id = pet.petId, stars = rare.starNum, name = pet.name }
+          candidates[#candidates + 1], byId[entry.id] = entry, entry
+        end
+      end
+    end
+    table.sort(candidates, function(a, b)
+      if a.stars ~= b.stars then return a.stars > b.stars end
+      return a.id < b.id
+    end)
+    return s
+  end
+
+  local function readVerify(info)
+    local reply = info.details and info.details.challengePetVerifyInfo
+    return reply and reply.petVerify
+  end
+
+  -- 原版 protobuf 对已返回记录中的缺省星数读 0。缺记录或计划不符不能视为零星。
+  local function verifyValue(record)
+    if not record or record.planId ~= planId then return nil end
+    if record.verifyValue == nil then return 0 end
+    if math.type(record.verifyValue) == "integer" then return record.verifyValue end
+  end
+
+  function M.onServerInfo(s, info, ctx)
+    local value = verifyValue(readVerify(info))
+    assert(value ~= nil,
+      "精灵验证记录缺失或与当前计划不符，请刷新。")
+    s = base.onServerInfo(s, info, ctx)
+    -- 0 星即第一档。未激活时保留服务端返回的负值，未读取时才是 nil。
+    s.verifyValue, s.verifyPicking = value, nil
+    return s
+  end
+
+  local function canSubmit(s, pet)
+    return pet and s.verifyValue ~= nil and pet.stars > s.verifyValue
+  end
+
+  local function changeText(current, pet)
+    local nextLevel = levelAt(pet.stars)
+    if nextLevel == current then return "可提高记录，鼓舞等级不变" end
+    return (current and "可升级至 " or "可激活 ") .. nextLevel.level .. " 级鼓舞"
+  end
+
+  function M.view(s, args, ctx)
+    local page = base.view(s, args, ctx)
+    if not planId then return page end
+    local sections = copyList(page.header.ruleSections)
+    sections[#sections + 1] = rule
+    page.header.ruleSections = sections
+    local current, best = levelAt(s.verifyValue), candidates[1]
+    local headline = "战斗鼓舞 · 等待读取"
+    if current then
+      headline = "战斗鼓舞 " .. current.level .. " 级 · 已验证 " .. s.verifyValue .. " 星"
+    elseif s.verifyValue ~= nil then
+      headline = "战斗鼓舞 · 未验证"
+    end
+    local content = {
+      Kit.row({ Kit.petAvatar(raceId, { size = 32 }), Kit.text(headline, { weight = "bold", flex = 1 }) }),
+    }
+    if current then content[#content + 1] = Kit.text(current.effect) end
+    if s.verifyValue ~= nil then
+      local hint = targetName
+      if not best then
+        hint = hint .. " · 暂无可验证的背包精灵"
+      elseif canSubmit(s, best) then
+        hint = hint .. " · 最高 " .. best.stars .. " 星，" .. changeText(current, best)
+      else
+        hint = hint .. " · 暂无更高星数"
+      end
+      content[#content + 1] = Kit.text(hint, { style = "caption" })
+      if canSubmit(s, best) then
+        content[#content + 1] = Kit.button("选择验证精灵", { actionId = "chooseVerifyPet" })
+      end
+    end
+    page.stagePanel[#page.stagePanel + 1] = Kit.uiBox("petVerify", Kit.card(Kit.col(content, { gap = "xs" })))
+    return page
+  end
+
+  function M.onAction(s, args, ctx)
+    if args.actionId == "chooseVerifyPet" then
+      if not canSubmit(s, candidates[1]) then return s, nil end
+      local options, current = {}, levelAt(s.verifyValue)
+      for i, pet in ipairs(candidates) do
+        local enabled = canSubmit(s, pet)
+        options[i] = { id = pet.id, label = pet.name .. " · " .. pet.stars .. " 星 · #" .. pet.id,
+          enabled = enabled, subtitle = enabled and changeText(current, pet) or "未超过已验证记录" }
+      end
+      s.verifyPicking = s.verifyValue
+      return s, fx.openPicker("options", "确认验证精灵", "submitVerifyPet", { options = options })
+    end
+    if args.actionId ~= "submitVerifyPet" then return base.onAction(s, args, ctx) end
+    local selected = args.payload and args.payload.selected
+    local pet = type(selected) == "table" and #selected == 1 and byId[selected[1]]
+    if s.verifyPicking ~= s.verifyValue or not canSubmit(s, pet) then return s, nil end
+    s.verifyPicking = nil
+    s.verifyPending = { id = pet.id, value = pet.stars }
+    local upgraded = levelAt(pet.stars) ~= levelAt(s.verifyValue)
+    return s, fx.mutate("verifyPet", "challengeSetPetVerify", { planId = planId, verifyPetId = { pet.id } },
+      { feedbackTitle = upgraded and "验证成功，战斗鼓舞已提升" or "验证记录已提高，鼓舞等级不变" })
+  end
+
+  local function matches(s, args)
+    local pending, req, record = s.verifyPending, args.effect.request, args.ack.petVerify
+    return pending and args.effect.route == "challengeSetPetVerify" and req.planId == planId
+      and req.verifyPetId and #req.verifyPetId == 1 and req.verifyPetId[1] == pending.id
+      and verifyValue(record) == pending.value
+  end
+
+  function M.checkMutateAck(s, args, ctx)
+    if args.effect.kind ~= "verifyPet" then return base.checkMutateAck(s, args, ctx) end
+    return s, { ok = matches(s, args) == true }
+  end
+
+  function M.verifyReload(s, args, ctx)
+    if args.effect.kind ~= "verifyPet" then return base.verifyReload(s, args, ctx) end
+    local value = verifyValue(readVerify(args.info))
+    local ok = matches(s, args) and value ~= nil and value == s.verifyValue
+      and s.verifyValue >= s.verifyPending.value
+    if ok then s.verifyPending = nil end
+    return s, { verified = ok == true }
+  end
+
+  return M
+end
+
+-- ActivityShopExtension (84)。allTime 按 buyTimes 限购，buyTimesInActivity 仅对应 activityLimitCount。
+function Trial.shopCounts(info, shopType, activityId)
+  local data = info.details and info.details.aoqiGodShopInfo
+  assert(data and data.type == shopType and data.activityId == activityId, "商城记录与当前活动不符，请刷新。")
+  local counts = {}
+  for _, item in ipairs(data.infos or {}) do
+    counts[tostring(item.itemId)] = item.buyTimes
+  end
+  return counts
+end
+
+function Trial.shopRemaining(shop, product)
+  if not shop.purchases then return 0 end
+  return math.max(0, product.limit - (Trial.get(shop.purchases, product.id) or 0))
+end
+
+function Trial.shopBuy(shop, shopType, activityId, product, count, title)
+  if not shop.purchases or count < 1 or product.limit > 0 and count > Trial.shopRemaining(shop, product) then return nil end
+  local bought = Trial.get(shop.purchases, product.id) or 0
+  shop.pendingBuy = { itemId = product.id, count = count, expected = product.limit > 0 and bought + count or nil }
+  return fx.mutate("exchange", "aoqiGodShopBuy",
+    { type = shopType, activityId = activityId, itemId = product.id, count = count }, { feedbackTitle = title })
+end
+
+function Trial.shopReceipt(shop, effect, ack, shopType, activityId)
+  local req, pending = effect.request, shop.pendingBuy
+  return pending ~= nil and effect.route == "aoqiGodShopBuy" and req.type == shopType and ack.type == shopType
+    and req.activityId == activityId and ack.activityId == activityId and (ack.changeSetId or 0) > 0
+    and req.itemId == pending.itemId and ack.itemId == pending.itemId and req.count == pending.count
+    and (not pending.expected or ack.buyTimes == nil or ack.buyTimes >= pending.expected)
+end
+
+function Trial.shopVerified(shop, args)
+  local pending = shop.pendingBuy
+  local req = args.effect.request
+  if not shop.purchases or not Trial.shopReceipt(shop, args.effect, args.ack, req.type, req.activityId) then return false end
+  local bought = Trial.get(shop.purchases, pending.itemId) or 0
+  -- 不限量商品不累计 buyTimes，核对本次变更单和刷新后的商城身份即可。
+  if pending.expected and bought < (args.ack.buyTimes or pending.expected) then return false end
+  shop.pendingBuy = nil
+  return true
 end
 
 return Kit

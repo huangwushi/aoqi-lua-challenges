@@ -1,7 +1,31 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T05:52:59.350437Z",
+  "generatedAt": "2026-12-26T14:21:49.041742Z",
   "packs": [
+    {
+      "key": "ai_xin_mm_plus",
+      "title": "神曜天使·爱心梦梦",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 239002,
+      "enabled": true,
+      "archivePath": "packs/ai_xin_mm_plus-v1.zip",
+      "size": 8398,
+      "sha256": "b44019875889bed6ec99601ad9e04e198329b771f74ddbede671b3240fdcb76f",
+      "archiveSha256": "3d54433d12a5c15fb54039684dde82aeaf16a8931775cb87ac4706e3fdc20d8b"
+    },
+    {
+      "key": "an_hei_mm_challenge",
+      "title": "暗黑梦梦",
+      "version": 2,
+      "minSchemaVersion": 3,
+      "activityId": 8,
+      "enabled": true,
+      "archivePath": "packs/an_hei_mm_challenge-v2.zip",
+      "size": 7803,
+      "sha256": "37fae86900d6daf82e539137140ece037009ea279f0697ffe3aae6d45c57d867",
+      "archiveSha256": "4c762322bb20c27c48256150ad3b84faf629d1124fe81c92c317a3faa6369b61"
+    },
     {
       "key": "angel_power",
       "title": "神国百相·权天使",
@@ -25,6 +49,30 @@
       "size": 4836,
       "sha256": "5f8b59ca8d4d2cc530ce1da498f42ce84d019b50e1b0ad92eec468ff467e921d",
       "archiveSha256": "955aa87c8de82154dddaba90f80df13cf29df913a55874cd108846af44029e34"
+    },
+    {
+      "key": "ares_mom",
+      "title": "生命女神·盖西瑞",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 51,
+      "enabled": true,
+      "archivePath": "packs/ares_mom-v1.zip",
+      "size": 10908,
+      "sha256": "925530d694c96fe12c9c332ece833cb8272fdb4d3b8d466e31745043349c961f",
+      "archiveSha256": "a4e1e1bb7cee31815388849d02b207e1fd06f6792996fc0779d7d5a79668e47d"
+    },
+    {
+      "key": "aruisi",
+      "title": "生命王者·阿瑞斯",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 1,
+      "enabled": true,
+      "archivePath": "packs/aruisi-v1.zip",
+      "size": 4762,
+      "sha256": "2d113cb7661827f16459fbbc629aa810ac391e129e94b907ae76aefa536bacbf",
+      "archiveSha256": "24a60c7bd96afef4fcda43b2c31a694297731f8f520f1091e1d3d35282ce324a"
     },
     {
       "key": "ashe_challenge",
@@ -99,16 +147,40 @@
       "archiveSha256": "ab4cc5f3345aa7e91e0b8e844cfdf508f811e689e9f935e33f3b3308dc9710bf"
     },
     {
+      "key": "correct_principle_challenge",
+      "title": "轮回之神·正理",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 62,
+      "enabled": true,
+      "archivePath": "packs/correct_principle_challenge-v1.zip",
+      "size": 4940,
+      "sha256": "636bffe09d7c120f2f44759dfc16f5c3c093a4c45b5934cbd087f7fa8f5d073a",
+      "archiveSha256": "440e0ffe578d5a8a76281e2f792492609dc4e6695342ff18c3d32e088feca0b8"
+    },
+    {
+      "key": "cynthia",
+      "title": "飒影猎手·辛西娅",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 17,
+      "enabled": true,
+      "archivePath": "packs/cynthia-v1.zip",
+      "size": 4738,
+      "sha256": "9fed3910bfaba7bd3cf3a74511e54d78a783b39fa6a0bbc1456f77fbcbbb3a42",
+      "archiveSha256": "317449d338c68a04f86b89be02e00525e6cbcf538bd69a0bb9192bd2e1f6c0a2"
+    },
+    {
       "key": "di_yi_ming_plus",
       "title": "神曜学神·帝一鸣",
-      "version": 1,
+      "version": 2,
       "minSchemaVersion": 2,
       "activityId": 239003,
       "enabled": true,
-      "archivePath": "packs/di_yi_ming_plus-v1.zip",
-      "size": 5930,
-      "sha256": "1618bc723405e43179b0cee250d4e2cfa008f6daa4042382d128a4d50acaa98f",
-      "archiveSha256": "a7aaaaa147c9bdf5c43a5aa1a48de7e1d01ba1a25b22899c07a9f1fa6b869cfb"
+      "archivePath": "packs/di_yi_ming_plus-v2.zip",
+      "size": 8312,
+      "sha256": "ef79f2fc3b51249247f1cabfda0bce4a89e8981285c1ae6584eda6999dd00cde",
+      "archiveSha256": "c5d03109e8d7586fc3a8678cac55174dc288c94f7d0507deb98084733e1ecd1d"
     },
     {
       "key": "diana",
@@ -123,16 +195,28 @@
       "archiveSha256": "490821bd25ddbe00f7de8f42c7f39d18e26c83f7d53c464a0991a2973fa4b46d"
     },
     {
+      "key": "disorder_dragon_challenge",
+      "title": "无序之神·昧",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 252001,
+      "enabled": true,
+      "archivePath": "packs/disorder_dragon_challenge-v1.zip",
+      "size": 4420,
+      "sha256": "f2ca208d515a40f76872b566746f5d7376b8a3f69c3c7afb24774836df2b2ceb",
+      "archiveSha256": "7da0fdbcd445557b8aea5fb7781bca6eccf4f37e08cb46b0715e162c2c3d6676"
+    },
+    {
       "key": "divine_an",
       "title": "神曜殛主·安",
-      "version": 1,
+      "version": 2,
       "minSchemaVersion": 1,
       "activityId": 123015,
       "enabled": true,
-      "archivePath": "packs/divine_an-v1.zip",
-      "size": 3357,
-      "sha256": "f07c70d46bfbc4b787eed3e50ed3306d707d582d6e43d138f5fcdb8d0220e56e",
-      "archiveSha256": "e58a4740c4f22f60324544f42ada6ed514a579b094ae324e45a1d48ad26c8e01"
+      "archivePath": "packs/divine_an-v2.zip",
+      "size": 5186,
+      "sha256": "350d034d767be00e394ad686a2a7c0740d72042082e0eb84e73234812d45e4d9",
+      "archiveSha256": "2c21b9ab0ca5043500dfc2b944ee8bf6f9a072480dc1de12bf92e5ae17190712"
     },
     {
       "key": "divine_ao_jiu_clg",
@@ -169,6 +253,18 @@
       "size": 6129,
       "sha256": "3e057ed15aa2c5f687550598ce23e3e389cfed13db6f2ce2119803d8c3709bc0",
       "archiveSha256": "3cb1a6828f27e49dab1e21bbefee454f51879f363280d44e76116463d9141f8d"
+    },
+    {
+      "key": "divine_ci_yuan",
+      "title": "神曜万象·次元龙尊",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 302001,
+      "enabled": true,
+      "archivePath": "packs/divine_ci_yuan-v1.zip",
+      "size": 9979,
+      "sha256": "9e90e9dd0935d596e6eef4355c599d23dec160311292c0e4c8810237b8b55b66",
+      "archiveSha256": "00ea099caf58d9418aa329fd099fcd96551d65a3800993883e446fe6fba8f417"
     },
     {
       "key": "divine_dakinos_clg",
@@ -269,14 +365,14 @@
     {
       "key": "divine_fan_tian_clg",
       "title": "神曜命星·梵天",
-      "version": 1,
+      "version": 2,
       "minSchemaVersion": 2,
       "activityId": 253002,
       "enabled": true,
-      "archivePath": "packs/divine_fan_tian_clg-v1.zip",
-      "size": 5696,
-      "sha256": "4291cf672abc7601139011656e02f58a7e1b5119d3b40a723095f38fe6aeee34",
-      "archiveSha256": "92b729533762017de5af545f442745027b6433b3f31cd30b4766ca6fe28181ee"
+      "archivePath": "packs/divine_fan_tian_clg-v2.zip",
+      "size": 6295,
+      "sha256": "792646702c3d3b386d8c046798f3fbd8932b6840b9a2c7605c1f02607e5b43ac",
+      "archiveSha256": "745cecf61e394978308e75bf3c9b5fa431f69fa4ed3b0f0ec407d0dc8085f2a7"
     },
     {
       "key": "divine_farnas_clg",
@@ -325,6 +421,18 @@
       "size": 2370,
       "sha256": "403be795e7b88ae8d01fd97a180d1e4e5657cf204fea26c5b23a2f470c038870",
       "archiveSha256": "d39274673792ed0624ea4a168e196331e70287ba90d50198072d0788ade2defb"
+    },
+    {
+      "key": "divine_halo_game",
+      "title": "神曜圣骑·审判光轮",
+      "version": 1,
+      "minSchemaVersion": 1,
+      "activityId": 476001,
+      "enabled": true,
+      "archivePath": "packs/divine_halo_game-v1.zip",
+      "size": 7982,
+      "sha256": "2bc49dcbbb530594508f80994d848350e64e30fb20e317a76a4f87b2f2c2dc46",
+      "archiveSha256": "36b988ea8c9f6077a630102890a4f19965f1473e8ce0473b51560d6c4492e066"
     },
     {
       "key": "divine_hope",
@@ -389,14 +497,14 @@
     {
       "key": "divine_jieshen_clg",
       "title": "神曜解神·赤",
-      "version": 2,
+      "version": 3,
       "minSchemaVersion": 1,
       "activityId": 387001,
       "enabled": true,
-      "archivePath": "packs/divine_jieshen_clg-v2.zip",
-      "size": 8936,
-      "sha256": "bccebf858f72514eadaf841bee4e8b5d7853e34999afec39dd412233d1a9281e",
-      "archiveSha256": "94e32f715e201ccb9a099c11af4609a3e050f83c937c949479308d080dc6c183"
+      "archivePath": "packs/divine_jieshen_clg-v3.zip",
+      "size": 8878,
+      "sha256": "73bbae9d37a6140f90751ca02c05ef1fe00b123e92a5be371de00d3c39487e44",
+      "archiveSha256": "b98694a99fe43449cad66dcc5b3152ca57c8856fe1ae48e5186702e36bd95be4"
     },
     {
       "key": "divine_king_ci_yuan",
@@ -409,6 +517,18 @@
       "size": 3092,
       "sha256": "9818f8f7356bc6fd52d87fd3eeb927a3426989e7dc35d214a3dc4c001849c72b",
       "archiveSha256": "3972c1587250db5afb5f262062b3eda486f4bf68eb08d2782c119d14fa3d55bf"
+    },
+    {
+      "key": "divine_king_dragon",
+      "title": "神曜天元·王者圣龙",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 314001,
+      "enabled": true,
+      "archivePath": "packs/divine_king_dragon-v1.zip",
+      "size": 4005,
+      "sha256": "3bb24da8160fbf5aa62cced8fdef739d7729c788dae1a1034d7446209d29b708",
+      "archiveSha256": "b96e6e7190a6144c08b66e8b34b3fad76cda23e0a95214a826c6a9d42e8ce2cb"
     },
     {
       "key": "divine_king_ji_clg",
@@ -473,14 +593,14 @@
     {
       "key": "divine_lailisi_challenge",
       "title": "神曜梦魇·莱莉丝",
-      "version": 1,
+      "version": 2,
       "minSchemaVersion": 2,
       "activityId": 180,
       "enabled": true,
-      "archivePath": "packs/divine_lailisi_challenge-v1.zip",
-      "size": 3142,
-      "sha256": "73adab678ae90fa824980dea0ca5b1ba439682e87f9a91117c23e586f0827787",
-      "archiveSha256": "2088f393b790b2f26b743cfe61024a4f253213a5025690f027163a39a00cb144"
+      "archivePath": "packs/divine_lailisi_challenge-v2.zip",
+      "size": 3156,
+      "sha256": "aa84cb00d8eb366742aa265862e04397a34686a872187ff4e6f98b8b7467017c",
+      "archiveSha256": "f3a33ab816e49d47b9143e3d7e2947a14173cf15a55bb6f92316f23b6285967e"
     },
     {
       "key": "divine_longyan_challenge",
@@ -521,14 +641,14 @@
     {
       "key": "divine_luo_shi_qi",
       "title": "神曜夜羽·洛世琦",
-      "version": 1,
+      "version": 2,
       "minSchemaVersion": 2,
       "activityId": 208004,
       "enabled": true,
-      "archivePath": "packs/divine_luo_shi_qi-v1.zip",
-      "size": 11443,
-      "sha256": "d64c62c6fe94e72c047a61ce08504bee70f2c08d3890f6ad3470655f5b5dc94a",
-      "archiveSha256": "322e53fbf16caa777c40e9ce4e35bc98536105c5399c7ef26417d286227e2f3c"
+      "archivePath": "packs/divine_luo_shi_qi-v2.zip",
+      "size": 11448,
+      "sha256": "0e414f0a0434a28a8d647ab018e9a645281b7da35a92f91a79f2b80d3fc3d349",
+      "archiveSha256": "81b631f8d7167b36b79d832962f5aa50a690e04488abed150774b9e0aeee7c27"
     },
     {
       "key": "divine_mi_rui_ke_clg",
@@ -545,14 +665,14 @@
     {
       "key": "divine_mi_xi_xi",
       "title": "神曜信使·蜜西西",
-      "version": 1,
+      "version": 2,
       "minSchemaVersion": 1,
       "activityId": 274002,
       "enabled": true,
-      "archivePath": "packs/divine_mi_xi_xi-v1.zip",
-      "size": 4061,
-      "sha256": "ab491ed8c2d9460972107cdf09fbb41f34b00812cc2ddb225d7122a3a830383a",
-      "archiveSha256": "92bb3a783c4dc96fe4c6158e60c04d7db024b9463d88a1914ae685aa99ee1637"
+      "archivePath": "packs/divine_mi_xi_xi-v2.zip",
+      "size": 4147,
+      "sha256": "91a5c2062a4cf4b0276e57cb834dc3e7ebeaf3892bbf83eba9288d8135261834",
+      "archiveSha256": "706d483b314d6a31bc7a2b23e821f957a9cce0250f50c89def0e3976ad9f0abb"
     },
     {
       "key": "divine_mi_ya_clg",
@@ -601,6 +721,30 @@
       "size": 5192,
       "sha256": "fb81a1daa8192c9a478b1c3a563695da9ba6e490770204a41d08ae6eb6e639c0",
       "archiveSha256": "3c249873190da8bb1c174c3a4e552d39825c14ecadf2455c1ba960f6bff3e548"
+    },
+    {
+      "key": "divine_noah_light",
+      "title": "昼夜神祇·诺雅",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 14000,
+      "enabled": true,
+      "archivePath": "packs/divine_noah_light-v1.zip",
+      "size": 3392,
+      "sha256": "5fb996e49226afc848d2d915c434221ad34d6ce90bc374975c630defc61ad424",
+      "archiveSha256": "5512792ec17efd5a56dcd96f85538452cb2eb0ca2d2a69507f080479498f507b"
+    },
+    {
+      "key": "divine_noah_time",
+      "title": "时间神祇·诺亚",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 10145,
+      "enabled": true,
+      "archivePath": "packs/divine_noah_time-v1.zip",
+      "size": 3408,
+      "sha256": "fe7ca33873721d85a2e38b79694908a1b2a3363d23502c523c1eb659364abada",
+      "archiveSha256": "5c5aae8af960abed60cd79432fb5398c043e51677b28be1f3b84adfb1840505f"
     },
     {
       "key": "divine_nuo_ya_clg",
@@ -891,6 +1035,18 @@
       "archiveSha256": "1031e6fad1af813bd48ea261c008006729393f5b4fa2af3b4e31aa0f1ec3e039"
     },
     {
+      "key": "dominate_noah",
+      "title": "凯旋英神·诺亚",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 56,
+      "enabled": true,
+      "archivePath": "packs/dominate_noah-v1.zip",
+      "size": 10523,
+      "sha256": "525be211cdad6836f851cecdaa5d92819b59b1fd7933d7f12c301e5099730b6a",
+      "archiveSha256": "2f85d0c7b0dc09dfaeb75697341655e565dc117da34194bcdb962a53a53de9ab"
+    },
+    {
       "key": "dragon_king_aruishi",
       "title": "秩序龙皇·阿瑞斯",
       "version": 1,
@@ -913,6 +1069,18 @@
       "size": 7153,
       "sha256": "40e1f9e2b10e1db86200ee4e855664f5ecb0dcbdfa259452273e2a79da65b8dc",
       "archiveSha256": "2477e0cb777b62d25df59b8e6295be82f6f1c7cde359caaeb19aadfd67764fac"
+    },
+    {
+      "key": "dragon_respect_challenge",
+      "title": "神爵·龙尊圣主",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 194001,
+      "enabled": true,
+      "archivePath": "packs/dragon_respect_challenge-v1.zip",
+      "size": 10367,
+      "sha256": "917e03a4d2639592b53cc3815ea3f795c01de9d3f02713d9eb790941a512f40a",
+      "archiveSha256": "cd2b1c01b3b93c823fffd12411c31c97b94bf40913d712d9bd8311a705f92034"
     },
     {
       "key": "dragon_vein_nuo_ya_clg",
@@ -963,6 +1131,54 @@
       "archiveSha256": "bf4ce1f323188619a45768d9aa4a109b9e9406efd668bf31c0c3b909ab4d3d36"
     },
     {
+      "key": "dual_dragon_challenge",
+      "title": "神判·双生圣龙",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 258001,
+      "enabled": true,
+      "archivePath": "packs/dual_dragon_challenge-v1.zip",
+      "size": 8741,
+      "sha256": "50396e27431cab05d4c6e89e3e67c2808a7c43f938e02f90fba550ce9f9b1c7c",
+      "archiveSha256": "d002d55594c2b903db117967b007002f1bcf74baa5200f145d52ede1a270434c"
+    },
+    {
+      "key": "duo_la_light",
+      "title": "神曜极睿·哆啦梦梦",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 279001,
+      "enabled": true,
+      "archivePath": "packs/duo_la_light-v1.zip",
+      "size": 7254,
+      "sha256": "74d01c8c712786c3a31d3f5d281224c43509807acaa8053f68c7b3caf5fe0e41",
+      "archiveSha256": "9498fb7b25a04168620d4b8a4479884cefc57e17d6ef8bf79fb6064b58fb932f"
+    },
+    {
+      "key": "duo_la_mm",
+      "title": "哆啦梦梦",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 6,
+      "enabled": true,
+      "archivePath": "packs/duo_la_mm-v1.zip",
+      "size": 9747,
+      "sha256": "18e28a326b8478697353f0219d940989d6fb5d5fc6dd2c2f83ce2f03b3a3300b",
+      "archiveSha256": "1873271c6e377f28f47d1c2134466389cf066696171f6eb59089f5761f2801a9"
+    },
+    {
+      "key": "elf_king_path",
+      "title": "训练手册·送昆仑阵",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 1294,
+      "enabled": true,
+      "archivePath": "packs/elf_king_path-v1.zip",
+      "size": 11229,
+      "sha256": "db9bfc61ab5ecc81557fe6dff6deecb6da46ab7a9a717b637b03eedfb376391d",
+      "archiveSha256": "e1199e02867b276138f171f372645707ec98212d0608a89266e54d30c5c74c42"
+    },
+    {
       "key": "empress_clg",
       "title": "命运神谕·女帝",
       "version": 1,
@@ -975,16 +1191,76 @@
       "archiveSha256": "0091d1d76dc9b4bfe6cd50040b2c51acb6568af669810e3fce30e2d335a94ea5"
     },
     {
+      "key": "endless_dragon_holy",
+      "title": "烈焰·无烬圣龙（圣龙挑战）",
+      "version": 1,
+      "minSchemaVersion": 1,
+      "activityId": 123004,
+      "enabled": true,
+      "archivePath": "packs/endless_dragon_holy-v1.zip",
+      "size": 5244,
+      "sha256": "bfea72d6396a78dab4fbde98b05efb6b4c1917d76cf3b18cd06e9dc609324dc7",
+      "archiveSha256": "1db7465a79d0d74be49b9b0ea2c1bee71869e586d2a57847dd660e558dbd6934"
+    },
+    {
+      "key": "endless_dragon_legend",
+      "title": "烈焰·无烬圣龙（传说之战）",
+      "version": 1,
+      "minSchemaVersion": 1,
+      "activityId": 123005,
+      "enabled": true,
+      "archivePath": "packs/endless_dragon_legend-v1.zip",
+      "size": 5262,
+      "sha256": "f76295199e8183329a5c92067b91c527a6070b41f8d6dc71d663c16a1321b716",
+      "archiveSha256": "58c11ad392e5300905c3476cc3f555a74cc7fbe4c77ebbd80e1795b164b6d9b8"
+    },
+    {
+      "key": "endless_dragon_trial",
+      "title": "烈焰·无烬圣龙（无烬试炼）",
+      "version": 1,
+      "minSchemaVersion": 1,
+      "activityId": 123003,
+      "enabled": true,
+      "archivePath": "packs/endless_dragon_trial-v1.zip",
+      "size": 5268,
+      "sha256": "c192f0a20e7b8e91a243c42074d2ccdad2e298f0980c99476feee29ceac810f0",
+      "archiveSha256": "2832894c032117b0897036b8f3a77c399892eb86ba8d407729a10d356302c693"
+    },
+    {
+      "key": "eternal_challenge",
+      "title": "神曜永恒·阿瑞斯",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 297001,
+      "enabled": true,
+      "archivePath": "packs/eternal_challenge-v1.zip",
+      "size": 9642,
+      "sha256": "dc6b0ebd01874352056e2102c5ab2fa865c8cc17007dd62997d83fcdfae68847",
+      "archiveSha256": "7ba7f3841fd53c7c5f699bcc9af5756179d359f843aa13ddeccbeb8ab1265cf4"
+    },
+    {
+      "key": "eternal_holy_dragon_clg",
+      "title": "不朽枯木·永恒圣龙",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 301001,
+      "enabled": true,
+      "archivePath": "packs/eternal_holy_dragon_clg-v1.zip",
+      "size": 10948,
+      "sha256": "86fc379d66063a43b8b346f826236f030daeecc5f1f1aadd5432ab34ac5854ba",
+      "archiveSha256": "3773e7d4deb2e31ab42864ca339b9ce71fe981b19c63f506d653f9b93bec5700"
+    },
+    {
       "key": "faduzhixumainview",
       "title": "法度恒常·秩序",
-      "version": 1,
+      "version": 2,
       "minSchemaVersion": 2,
       "activityId": 284002,
       "enabled": true,
-      "archivePath": "packs/faduzhixumainview-v1.zip",
-      "size": 4942,
-      "sha256": "76453e7b99e6284a97f98d879e397f65f951767cb88537409f6741b96a621868",
-      "archiveSha256": "756421e9b434a66e3ddddb9c75d511bb25b26761d92f090c86b6697b56fce6fd"
+      "archivePath": "packs/faduzhixumainview-v2.zip",
+      "size": 4988,
+      "sha256": "a82e14a0a015a424a36cb37fbe6283fc0415f7474645745dfdd1b869af2e7c9b",
+      "archiveSha256": "1aa3e8d945d990702f9b074c4d700bd55ef6ee947183bc7056aa73b05c4ade09"
     },
     {
       "key": "fan_rui_challenge",
@@ -1023,6 +1299,114 @@
       "archiveSha256": "bb2b0c68dccdb04f3d5ce352c6807f8c5cd96e907f92aa6a098bd561f55edc1a"
     },
     {
+      "key": "fein_challenge",
+      "title": "灵界枷锁·费因",
+      "version": 2,
+      "minSchemaVersion": 3,
+      "activityId": 98,
+      "enabled": true,
+      "archivePath": "packs/fein_challenge-v2.zip",
+      "size": 7207,
+      "sha256": "299fb112026765bef31efdf46bd6446d47001d685c366d5aa9d237286b8f5d38",
+      "archiveSha256": "53f6a4c46dfcccb05a16bcc8d672a026ef8e1268ca5c15872cc7e1aa8efb7a77"
+    },
+    {
+      "key": "female_psychic",
+      "title": "命定之恶·尘",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 253001,
+      "enabled": true,
+      "archivePath": "packs/female_psychic-v1.zip",
+      "size": 6230,
+      "sha256": "98a5e1ef908bba013649619af99066bbebdadd44015d7465258d646d708d8de8",
+      "archiveSha256": "6f63487fbdcf2fb19dbc73ba448f7261de5b200b30edac8aba1bc1a040664747"
+    },
+    {
+      "key": "fire_dimension_challenge",
+      "title": "神曜赤甲·火次元",
+      "version": 1,
+      "minSchemaVersion": 1,
+      "activityId": 274001,
+      "enabled": true,
+      "archivePath": "packs/fire_dimension_challenge-v1.zip",
+      "size": 4157,
+      "sha256": "c8f71ab1fa3dc6763674d7fceb0abeb83d538b5df8f9b5a6fd8bddd0cfe020e8",
+      "archiveSha256": "19ff1a8717f3e0fa4ecb8253dfe22a84a5c05bbf0ab1be51dbcb1e74fb8ea03a"
+    },
+    {
+      "key": "fire_dragon_ashless",
+      "title": "赤龙银甲·火次元（无烬挑战）",
+      "version": 1,
+      "minSchemaVersion": 1,
+      "activityId": 123007,
+      "enabled": true,
+      "archivePath": "packs/fire_dragon_ashless-v1.zip",
+      "size": 5725,
+      "sha256": "b7b62d2d04a2deecefd2821da649a1e2289e7d964d52703a415a8ac53f14ebe5",
+      "archiveSha256": "08427e6621a9aea29309964e91beabf21503091bdfac8ca5ca0da8c7aa51bfd2"
+    },
+    {
+      "key": "fire_dragon_blaze",
+      "title": "赤龙银甲·火次元（赤焰之战）",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 123008,
+      "enabled": true,
+      "archivePath": "packs/fire_dragon_blaze-v1.zip",
+      "size": 5742,
+      "sha256": "bfbbc57f01bc18d2cbf4a377c96e22469e0b4818aeaec7ee8175fec6eefcfeaa",
+      "archiveSha256": "2be605097891d7e9410f1cb1587c628ba95d8665b08c5f5cbfe393431df490b2"
+    },
+    {
+      "key": "fire_dragon_long_yan",
+      "title": "赤龙银甲·火次元（龙炎试炼）",
+      "version": 1,
+      "minSchemaVersion": 1,
+      "activityId": 123006,
+      "enabled": true,
+      "archivePath": "packs/fire_dragon_long_yan-v1.zip",
+      "size": 5747,
+      "sha256": "892e211e5b97d0602aace92d88fd571c3cf5a4704a2414e85c5df6aafd7a19d4",
+      "archiveSha256": "8f2d27aa3f3be888ea14c227b7868b8715271e9716d305cee62b4b8498d34b8e"
+    },
+    {
+      "key": "fuyao_challenge",
+      "title": "神堕虚无·伏妖",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 272001,
+      "enabled": true,
+      "archivePath": "packs/fuyao_challenge-v1.zip",
+      "size": 3971,
+      "sha256": "ec1abbfcf6dfd968eaf645ae413bdf269293b7474243dcccc223e4f98c9fdf2e",
+      "archiveSha256": "3d7ca5783602d60b687d92d023213f716fc4e91cd7994dbc223bac62e5dbf2c8"
+    },
+    {
+      "key": "god_aruishi",
+      "title": "生命神祇·阿瑞斯（神启挑战）",
+      "version": 2,
+      "minSchemaVersion": 3,
+      "activityId": 47,
+      "enabled": true,
+      "archivePath": "packs/god_aruishi-v2.zip",
+      "size": 7366,
+      "sha256": "aa5289307b718fcdb78dbf443ea1ac0fee28cc8859f079bf356dddf87bed9d5a",
+      "archiveSha256": "dbca70732bf81b838212e205e659a0b80223f442e7585d893dc4098102cc3c20"
+    },
+    {
+      "key": "god_aruishi_ext",
+      "title": "生命神祇·阿瑞斯（生命主宰）",
+      "version": 2,
+      "minSchemaVersion": 3,
+      "activityId": 50,
+      "enabled": true,
+      "archivePath": "packs/god_aruishi_ext-v2.zip",
+      "size": 7318,
+      "sha256": "e967129d3ecfec7ef20dd7d217c36ca386eebbad7acf60707b4255b2dee7c153",
+      "archiveSha256": "02b93050ea2d87f028a87b451268e02ef8644b74c2741b4a51cf68bd794ca341"
+    },
+    {
       "key": "god_dark_dragon",
       "title": "暗星王者·超神",
       "version": 1,
@@ -1033,6 +1417,66 @@
       "size": 7981,
       "sha256": "7a7fb3480e30e427c7151dfb879a303a5cd6a7d6aaf322ba906fa3e2dd1df700",
       "archiveSha256": "3fdd1444108006d92a4cf44a9af9bfd60bfdb66a11e46b427612caeeb6973a40"
+    },
+    {
+      "key": "god_di_shi_tian",
+      "title": "智慧神祇·帝释天",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 41,
+      "enabled": true,
+      "archivePath": "packs/god_di_shi_tian-v1.zip",
+      "size": 6380,
+      "sha256": "b4a65c8e2782bfd6b05fb47f26358dc8eb8614cffd3e125d7811d03d33a8bc23",
+      "archiveSha256": "2a6971a579cf7d5d70e56128c58684dec77a579cef615449acac83f1db109db0"
+    },
+    {
+      "key": "god_long_yan",
+      "title": "力量神祇·龙炎",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 38,
+      "enabled": true,
+      "archivePath": "packs/god_long_yan-v1.zip",
+      "size": 9245,
+      "sha256": "b01b4ec92c2ba38e310e1b2bba0fbc0f88438bf673e1dae971459454403c31cd",
+      "archiveSha256": "ebecfbb78f1ec853be92ec6db1c2173ba376adc3c6d1c4a099b61ce7a2d9cc02"
+    },
+    {
+      "key": "god_xiuer",
+      "title": "是非神祇·修尔（神启挑战）",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 60,
+      "enabled": true,
+      "archivePath": "packs/god_xiuer-v1.zip",
+      "size": 7795,
+      "sha256": "39c44171a8fc6a0515460261e8daffe0e6729e0a918599f8857c3ee8d93392ff",
+      "archiveSha256": "32e85f87488f969c8eed0adf094fccfa1f2928ec91fa5e24f95166cdacb2abd7"
+    },
+    {
+      "key": "god_xiuer_ext",
+      "title": "是非神祇·修尔（是非之战）",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 61,
+      "enabled": true,
+      "archivePath": "packs/god_xiuer_ext-v1.zip",
+      "size": 7795,
+      "sha256": "fdb97a45cc73741153deed1b046d4c7ab6ea1d8e062907d5839bb94473a3f88b",
+      "archiveSha256": "92f3429e0c810b96d4e43afa1f78223dee6327d8a4d33f532b4a2d2d7257e6ae"
+    },
+    {
+      "key": "goddess_glory",
+      "title": "神曜炽火·热血梦梦",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 119,
+      "enabled": true,
+      "archivePath": "packs/goddess_glory-v1.zip",
+      "size": 7910,
+      "sha256": "8aad4ccd55c6799e233910310b09921c28de4e34587831d13da993d50e09b535",
+      "archiveSha256": "9de5d65c1e4861577dcfeca0639bb56f8ec44cb1f2b3b7ae5ce8ecbd39a53a57"
     },
     {
       "key": "growing_frenzy_dragon",
@@ -1057,6 +1501,18 @@
       "size": 3230,
       "sha256": "ba4bc4587e10d8054a381893c4546af0ab5aa5203e91e0e757fe5bb9b7d23c97",
       "archiveSha256": "ce4dcda6b3cc3f4538aeedb94eaa90852c218e7432dc4ac5b431fb20974b4930"
+    },
+    {
+      "key": "heart_grow_up",
+      "title": "心心",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 1,
+      "enabled": true,
+      "archivePath": "packs/heart_grow_up-v1.zip",
+      "size": 7906,
+      "sha256": "8dc77a66e9ea0491b4d72cad99abcc6bb233a9338048adc898f20df0ae60bfa6",
+      "archiveSha256": "65e5e216802f22ca4e6010fd4057c266c3bda995a76870d621f80fe55107958b"
     },
     {
       "key": "heart_of_ao_jiu_clg",
@@ -1095,6 +1551,30 @@
       "archiveSha256": "ce1c0d6dc5a4e9a1c8e3d8a66425c843ad31f67eda22e5564956203f96ef9690"
     },
     {
+      "key": "holy_challenge",
+      "title": "破空·圣光飞龙",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 181,
+      "enabled": true,
+      "archivePath": "packs/holy_challenge-v1.zip",
+      "size": 13281,
+      "sha256": "773e7a2931797db080222697de1af5465d72b94923e079ee7213766c49af5bcf",
+      "archiveSha256": "ff76a07af8a4baddf21b3f810e13b0d577fca9a8ce4c6d4cf7f0f0d3a4154fa1"
+    },
+    {
+      "key": "holy_dark_mm",
+      "title": "神曜佑魂·暗黑梦梦",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 284001,
+      "enabled": true,
+      "archivePath": "packs/holy_dark_mm-v1.zip",
+      "size": 5013,
+      "sha256": "87855bd2a6782abdf6e2d918c6492aaca7f66c427276ba9983d1165e70af245c",
+      "archiveSha256": "4e70e28b3d727d0e458fa481a031f652c7ed33b3cef2fa766fe5ba03c26bc435"
+    },
+    {
       "key": "holy_ice_king",
       "title": "神曜寒魄·冰灵王",
       "version": 1,
@@ -1119,6 +1599,78 @@
       "archiveSha256": "7fa141ab3a0c3abd2b3f6febba5ba7b80fc65116227d3796237aabd095d9d70e"
     },
     {
+      "key": "holy_water_order",
+      "title": "神曜法则·秩序圣龙",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 292001,
+      "enabled": true,
+      "archivePath": "packs/holy_water_order-v1.zip",
+      "size": 9747,
+      "sha256": "b13cf57c7bd550cb7b1c012894ceb9060141a8ac4d653b58aa7187980ea0eb95",
+      "archiveSha256": "bc6b2dd63a89422722a61dfeab98eb2ccf52f7b04b69e38dddad7e2f75761be9"
+    },
+    {
+      "key": "huarong_road",
+      "title": "圣骑·光轮",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 171001,
+      "enabled": true,
+      "archivePath": "packs/huarong_road-v1.zip",
+      "size": 8066,
+      "sha256": "97578a2a1d69fa79d3b3319541514bbdff3f73a0c64c9ec53a7fecdbc3e4f129",
+      "archiveSha256": "231504268e7fe9d5212ffbd86b91f7cdc9137966265818bdbfcc1cd724f4e5ac"
+    },
+    {
+      "key": "huo_qi_lin",
+      "title": "桀骜烈炎·火麒麟",
+      "version": 1,
+      "minSchemaVersion": 1,
+      "activityId": 111,
+      "enabled": true,
+      "archivePath": "packs/huo_qi_lin-v1.zip",
+      "size": 7743,
+      "sha256": "5c229e702c9a4419e857db573b1cf745aeb814cca39a42d1c8607b5c4dd4ed49",
+      "archiveSha256": "a887e758fa045622ae57d59aa289743396cbc0ec8ec06bf6a68f7058d75b1602"
+    },
+    {
+      "key": "ice_qibu_game",
+      "title": "雪绒喵语·冰奇布",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 507001,
+      "enabled": true,
+      "archivePath": "packs/ice_qibu_game-v1.zip",
+      "size": 10246,
+      "sha256": "eadee0aa6889a80a03aa47ea86ddab01e926273fa982928e03ab2bd5d6ef2f6b",
+      "archiveSha256": "586d1026d87f6435c1d57719d007924b4b43bd831aade387d8449615d750af0d"
+    },
+    {
+      "key": "infinite_future",
+      "title": "无限未来·∞",
+      "version": 1,
+      "minSchemaVersion": 1,
+      "activityId": 123001,
+      "enabled": true,
+      "archivePath": "packs/infinite_future-v1.zip",
+      "size": 5226,
+      "sha256": "278a25b5ef714648e8627cbd16cbe72ca858050800cd7664392474f844f1fe50",
+      "archiveSha256": "a74f0e3de220abcd67e023a65d9e693b4bdfcc4e909dc7bd7d030e57b3095170"
+    },
+    {
+      "key": "integration_challenge",
+      "title": "圣域双星·希妮安",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 386,
+      "enabled": true,
+      "archivePath": "packs/integration_challenge-v1.zip",
+      "size": 8695,
+      "sha256": "05d0e9ddafad23266e6d735a538b057f37fabbcffd0f00b9b79b5e63d3c66449",
+      "archiveSha256": "d2297e82ef9c0a2bc687df6eea361d848e0570f12b7920a1521706c7070c20ff"
+    },
+    {
       "key": "ji_clg",
       "title": "伙伴意志·极",
       "version": 1,
@@ -1129,6 +1681,18 @@
       "size": 7475,
       "sha256": "dd388eca106b4ea0998fb91a658d94be1a01b6070e5d15cba6b4f6b49438ec90",
       "archiveSha256": "c6102ada4adf35b000ba5167ce7801e4c3ee2f392d194a25c6fe9d91dd8bfae5"
+    },
+    {
+      "key": "jie_huang_challenge",
+      "title": "万物恩泽·界皇",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 218002,
+      "enabled": true,
+      "archivePath": "packs/jie_huang_challenge-v1.zip",
+      "size": 9807,
+      "sha256": "589e719912bb00fd5808cca892fe4e476a158ef39e5bdbf706e5007da714b409",
+      "archiveSha256": "e124ad5bb37d53c4ecbf23a6b039b9654470d6db159c89584f772e42f0b8ee9b"
     },
     {
       "key": "jiu_clg",
@@ -1167,6 +1731,18 @@
       "archiveSha256": "a5bc96fc267cdc6603e3e517be117c8a2e43a11cc45ef01803af365480bd4a41"
     },
     {
+      "key": "king_ciyuan",
+      "title": "神崇王者·次元",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 241001,
+      "enabled": true,
+      "archivePath": "packs/king_ciyuan-v1.zip",
+      "size": 10685,
+      "sha256": "c8ec0d58096baa285063e2e5fa2e1d8ddef37c51d544828ec60a4ae197497bcf",
+      "archiveSha256": "81afcf0a55a020c9a6bcd2a0d12a4d736b412940e4b24f20b52eef1cb9b1f31a"
+    },
+    {
       "key": "king_isaac_clg",
       "title": "造物王者·以撒",
       "version": 1,
@@ -1177,6 +1753,30 @@
       "size": 3275,
       "sha256": "46abc9d298ad8b476143ead79de9b67e04d739edf752284997fe8a9b35fd547d",
       "archiveSha256": "d39484b8e24e12be8c137273bac166b357ce59ef6e6b6393a226579554288fa5"
+    },
+    {
+      "key": "king_ji_challenge",
+      "title": "龙魂王者·极",
+      "version": 1,
+      "minSchemaVersion": 1,
+      "activityId": 308001,
+      "enabled": true,
+      "archivePath": "packs/king_ji_challenge-v1.zip",
+      "size": 8141,
+      "sha256": "4756f044d3718cba92560bbf686bdcc378b0bea4d14674b0623373091eaacd52",
+      "archiveSha256": "e177bbc61489a0fecb946a0195498f4d665c8283bb639fac6a169b8e42ca79b7"
+    },
+    {
+      "key": "king_meng_meng_challenge",
+      "title": "祈唤璨星·王者梦梦",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 278001,
+      "enabled": true,
+      "archivePath": "packs/king_meng_meng_challenge-v1.zip",
+      "size": 5793,
+      "sha256": "9ca432aed9f330bdc8fa606db665d6b35cd6654a94482eea9d69c9c4bb09b01e",
+      "archiveSha256": "35cbfb524ce97294094093434a1249d68c731cf6f4457f2e53626d087f76fff3"
     },
     {
       "key": "king_mo_yan_clg",
@@ -1215,6 +1815,18 @@
       "archiveSha256": "2d43680396a0e450bf68edf169086bb09bdd0795e7fe4272f009e97d140c7fda"
     },
     {
+      "key": "king_order",
+      "title": "神临王者·秩序",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 110002,
+      "enabled": true,
+      "archivePath": "packs/king_order-v1.zip",
+      "size": 4055,
+      "sha256": "33c8083591be19344053f1537ecc7e2b1ebc63965f42f678d5e5aa531e128ccd",
+      "archiveSha256": "1b76aa92a8502c0e5cc3e15ce56a715fb3de5521a71a4ea43bf760376270aad5"
+    },
+    {
       "key": "king_space_dragon_clg",
       "title": "恒古王者·时空龙尊",
       "version": 1,
@@ -1251,6 +1863,18 @@
       "archiveSha256": "82669c80c2921de9b825be8368da1c936cac0932dc48256471d2b0d4b6f42604"
     },
     {
+      "key": "kun_lun_challenge",
+      "title": "创界天衍·昆仑",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 304001,
+      "enabled": true,
+      "archivePath": "packs/kun_lun_challenge-v1.zip",
+      "size": 6187,
+      "sha256": "f420a7fa08c2e0401e74f7211a0fc4220ef752e4b1bcce10dd1b995ac02200ca",
+      "archiveSha256": "d909d258b015a9a1ab24e5ab1f5d26bb60f653ab311c2e8dd5d8935636968193"
+    },
+    {
       "key": "kun_wu_clg",
       "title": "创始天璇·昆吾",
       "version": 1,
@@ -1273,6 +1897,174 @@
       "size": 5633,
       "sha256": "a91e5a813582948b8222a16bc56124fc65e0683561ce02d82fb4d2f732ebb86a",
       "archiveSha256": "e53fd64d2cfb3d5c6989d6d5c118e38caedc420af1f008c1f91bc292fe01833c"
+    },
+    {
+      "key": "legend_bai_hu",
+      "title": "天冰神虎",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 10203,
+      "enabled": true,
+      "archivePath": "packs/legend_bai_hu-v1.zip",
+      "size": 14678,
+      "sha256": "cac9d0972ca30f0fd8e0acc77dfd0cdbb2c7fa7eeaa69a8a5ec7d5d3ae54ef24",
+      "archiveSha256": "1b0229a88788827876792baa81dc6e7cd7d183b0009f92f3f1d9903eef5a211d"
+    },
+    {
+      "key": "legend_bu_si_xing",
+      "title": "烈焰·不死星",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 10337,
+      "enabled": true,
+      "archivePath": "packs/legend_bu_si_xing-v1.zip",
+      "size": 14686,
+      "sha256": "a56f5e24fa981d1ec52dbb60dea50e3759a7e401f92bafb882a0cb40e5cbf6a6",
+      "archiveSha256": "15dc815a34e6820541bf88f13c15daaafec3bcfc7e8943f32368d153036f8979"
+    },
+    {
+      "key": "legend_cang_ling_shi",
+      "title": "无畏·苍零式",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 10083,
+      "enabled": true,
+      "archivePath": "packs/legend_cang_ling_shi-v1.zip",
+      "size": 14884,
+      "sha256": "790990c067cba50c68e2bc8981b01b5d97c1b602457f532e7b215b891cd0fd14",
+      "archiveSha256": "b718725c2a2870458a54549d5434116c8577759eb0b59b649e528c6e54a5487f"
+    },
+    {
+      "key": "legend_kong_wu_liu",
+      "title": "寒战·空无流",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 10084,
+      "enabled": true,
+      "archivePath": "packs/legend_kong_wu_liu-v1.zip",
+      "size": 14882,
+      "sha256": "acac3bf12866b7316532de62d346259d71610c5e97017a6577078ab618fe0043",
+      "archiveSha256": "97e0551903bfe615bc8fa759ace76818f4bc3e4486a1cb676498d9c62c3c2e5b"
+    },
+    {
+      "key": "legend_kung_fu_panda",
+      "title": "功夫熊猫",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 10159,
+      "enabled": true,
+      "archivePath": "packs/legend_kung_fu_panda-v1.zip",
+      "size": 18409,
+      "sha256": "54e847f117d379ff923bed5f6a501b881b22480ddef7a113c26a5d5e8f2a94e9",
+      "archiveSha256": "dead7d47c3f3760faadcb615f697e3ce2681f292b94231974f7044fed62210d7"
+    },
+    {
+      "key": "legend_long_jun_yan",
+      "title": "烈阳·龙君焰",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 10082,
+      "enabled": true,
+      "archivePath": "packs/legend_long_jun_yan-v1.zip",
+      "size": 14883,
+      "sha256": "ccaf76a6b467eb4fbbed2af27ae62ad3a5d6fbf3bac38862dd233b9d4d5c5fde",
+      "archiveSha256": "1221c4359bb8a36910a0d202d0fb3a63ab1181756b9a88d508876f47f87e9c2a"
+    },
+    {
+      "key": "legend_luo_sa",
+      "title": "沙之王者·洛萨",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 10131,
+      "enabled": true,
+      "archivePath": "packs/legend_luo_sa-v1.zip",
+      "size": 14689,
+      "sha256": "f6e2b59f11100d67a3d87dc7b447c3a34ca36648de991c7de4ceb2424f7a0321",
+      "archiveSha256": "336948f1d30743ae20311e1acfe82413e56f69ed1289cf1d95f2ee7a4fd68ff3"
+    },
+    {
+      "key": "legend_mi_qi_lin",
+      "title": "食神·米淇淋",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 10335,
+      "enabled": true,
+      "archivePath": "packs/legend_mi_qi_lin-v1.zip",
+      "size": 14686,
+      "sha256": "d3e743485755bec3433361aa5626c397065f1f6e6ad4fb546ef5f574e16de3c8",
+      "archiveSha256": "06552d6363561d5c971942e2ef74b1767d1a6468fd4636939d30512b17511297"
+    },
+    {
+      "key": "legend_qian_niao_wan",
+      "title": "千鸟丸",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 10155,
+      "enabled": true,
+      "archivePath": "packs/legend_qian_niao_wan-v1.zip",
+      "size": 17308,
+      "sha256": "a701c8369e6c2959dd5c6da6a68efe4f3ea139e3334b651dd912b5334ff809e2",
+      "archiveSha256": "1fae311846d29051df48a4104ec89c70a267ba19231c38dd7bb80d78b7f5dffe"
+    },
+    {
+      "key": "legend_xing_ge",
+      "title": "天威雷神·星格",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 10130,
+      "enabled": true,
+      "archivePath": "packs/legend_xing_ge-v1.zip",
+      "size": 14689,
+      "sha256": "e3655c4ee3e025013984b5009399a57544a6513d508a3b69b26dcd1c5f3d3791",
+      "archiveSha256": "6e32f261809be640a61cd39ff896d1414894f79335aa144e10f9a41216048ef0"
+    },
+    {
+      "key": "legend_xing_lan_long",
+      "title": "不败传说·星蓝龙",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 10127,
+      "enabled": true,
+      "archivePath": "packs/legend_xing_lan_long-v1.zip",
+      "size": 14699,
+      "sha256": "bd797e4c5511978d67f1abece770721eb06f8d204841097398ba4df4065ccb5f",
+      "archiveSha256": "1a375cc323681d8f916fa33947c17c1f60b39140875963276d2ff6de41526e84"
+    },
+    {
+      "key": "legend_xuan_wu",
+      "title": "真元玄武",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 10202,
+      "enabled": true,
+      "archivePath": "packs/legend_xuan_wu-v1.zip",
+      "size": 14677,
+      "sha256": "a92defb4810531192ed427c6b467b85fbd0c7d912fe04350476f5765c8cdd549",
+      "archiveSha256": "095b5461d728d4c0b0da8ad97110877dd21610ec8b7467477d7c649dd4385011"
+    },
+    {
+      "key": "legend_zhen_long",
+      "title": "混元天命·真龙",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 10129,
+      "enabled": true,
+      "archivePath": "packs/legend_zhen_long-v1.zip",
+      "size": 14692,
+      "sha256": "008bdb254cfdefc8ef131a60be85bfc4580dce357c4bbd712253653eef643893",
+      "archiveSha256": "fcae1c2705dfe3619332432400c36db7e0a52b0e3e6f8609012cf8005f530bd1"
+    },
+    {
+      "key": "legend_zhu_que",
+      "title": "天炎朱雀",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 10204,
+      "enabled": true,
+      "archivePath": "packs/legend_zhu_que-v1.zip",
+      "size": 14680,
+      "sha256": "c2786ada71905d43ad030384deb4b80fcfb9a46b7ce1c90e02a850ff2852d3bb",
+      "archiveSha256": "b3acaf913586d5bfaf15d8d2957ccf1a895db27ba144e1e33efebad4a4161b83"
     },
     {
       "key": "lian_jin",
@@ -1299,6 +2091,54 @@
       "archiveSha256": "f6dcfd043c536640ea3fcf4f8360db13da520797e104dbc9d7998fcdf7633d07"
     },
     {
+      "key": "light_king_challenge",
+      "title": "神圣·光明王",
+      "version": 2,
+      "minSchemaVersion": 3,
+      "activityId": 10,
+      "enabled": true,
+      "archivePath": "packs/light_king_challenge-v2.zip",
+      "size": 12913,
+      "sha256": "2abc276a92578134c5311561ebc869d09b52eee0f82fca26a8666c5410695899",
+      "archiveSha256": "60bff5d42c4938a5999c6d494474fee349a86efea53ceb085e7d285319d30fdf"
+    },
+    {
+      "key": "long_nv_challenge",
+      "title": "龙女·耶梦加得",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 16,
+      "enabled": true,
+      "archivePath": "packs/long_nv_challenge-v1.zip",
+      "size": 7611,
+      "sha256": "84d33b2564b520f868e34731fd38e8298d22e8456390717140b64fb733bb69a3",
+      "archiveSha256": "72f43454200d5690434555ef473948a8c175d03d12642aa1dcf82e2c02b8bf23"
+    },
+    {
+      "key": "lord_noah",
+      "title": "颂世神华·诺雅",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 135002,
+      "enabled": true,
+      "archivePath": "packs/lord_noah-v1.zip",
+      "size": 4366,
+      "sha256": "c54754547ed4f741ad4252d96207dc18bd274decbd59a8bc25218d3473579ee4",
+      "archiveSha256": "b382815fab614333fbb838e6310382886f6c0b8917e71a60c231ddc2f9e4cf5f"
+    },
+    {
+      "key": "louna_challenge",
+      "title": "绝息者·楼那",
+      "version": 1,
+      "minSchemaVersion": 1,
+      "activityId": 183001,
+      "enabled": true,
+      "archivePath": "packs/louna_challenge-v1.zip",
+      "size": 5002,
+      "sha256": "36be893cc67cbc41871863ce4a068c5430861427402ad9c5e4c58aaeb91649aa",
+      "archiveSha256": "e808deac8c9aaa90b6ad9ae63e672229c5486f31d6a710f6efd56382b814cb7f"
+    },
+    {
       "key": "lu_yin_jia_de_clg",
       "title": "绝命终焉·路因加德",
       "version": 1,
@@ -1321,6 +2161,42 @@
       "size": 4727,
       "sha256": "8cc3631af6d3ae679093bd7950215ad27f04dad8c29dca48517d25b7cf8ebe6f",
       "archiveSha256": "1612ffce9b376781cf86c63e264be6db655a5124c2eed3b76fd0fc19c1ba8bf5"
+    },
+    {
+      "key": "luo_ta",
+      "title": "大执政官·洛塔",
+      "version": 2,
+      "minSchemaVersion": 3,
+      "activityId": 59,
+      "enabled": true,
+      "archivePath": "packs/luo_ta-v2.zip",
+      "size": 7806,
+      "sha256": "1149c6efd4f8aa6acc7a50db58cc2d93b8bf22470bf6412fc4ebcc43ac061289",
+      "archiveSha256": "ed0547cdbcbb1022ba368af93fd8d760c6183a63a442b0a8c94999df8be70430"
+    },
+    {
+      "key": "messer",
+      "title": "育龙使·梅瑟",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 208002,
+      "enabled": true,
+      "archivePath": "packs/messer-v1.zip",
+      "size": 11378,
+      "sha256": "3a02736cf66658db83b3d0d606eadf2292b2abef6be724032e0ea9ddb5c8258e",
+      "archiveSha256": "a7f31491263ce8849eea77894207e15537d87afbd55618a364d0af8bc21aecc6"
+    },
+    {
+      "key": "mi_xi_xi",
+      "title": "八卦信使·蜜西西",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 135001,
+      "enabled": true,
+      "archivePath": "packs/mi_xi_xi-v1.zip",
+      "size": 4391,
+      "sha256": "edc949fde66fd2b82012b09e4fa43ff993866b4e72b785f0a9494b866fd50f24",
+      "archiveSha256": "e231a4f2164d93a83ef1071c25756898d8f7d6a83b1fc9617a3ef2d0a1542ee9"
     },
     {
       "key": "milk_dragon_clg",
@@ -1349,26 +2225,26 @@
     {
       "key": "ming_huang",
       "title": "幽夜锋影·冥皇",
-      "version": 1,
-      "minSchemaVersion": 2,
+      "version": 2,
+      "minSchemaVersion": 3,
       "activityId": 147,
       "enabled": true,
-      "archivePath": "packs/ming_huang-v1.zip",
-      "size": 4106,
-      "sha256": "a7959759257b0df4b10128a53aea7541596c854e67cd54e120117a574910b047",
-      "archiveSha256": "bfc36a6ccebfc7cd7c779d81c8f4e37ab720cee7b4846136a6f4275950e80de5"
+      "archivePath": "packs/ming_huang-v2.zip",
+      "size": 4481,
+      "sha256": "cee60419ca343d997882f2e0faea73840f0bf7f6d475416ba0d11b8615c3873f",
+      "archiveSha256": "983aba1d5c496f2fd7343bc4e5e430b17df4e6de4660e957e12a5ca8b3c24685"
     },
     {
       "key": "miracle_a_rui_shi",
       "title": "奇迹麓森·阿瑞斯",
-      "version": 1,
+      "version": 2,
       "minSchemaVersion": 2,
       "activityId": 208003,
       "enabled": true,
-      "archivePath": "packs/miracle_a_rui_shi-v1.zip",
-      "size": 11385,
-      "sha256": "24c03ed80d4dd15de26bb722ee638a63ae5461a3eb8424a06535db71485e1008",
-      "archiveSha256": "48714336d7af53ac1758ba10c031304a094171caf79bfd1206f309911f6c0fcc"
+      "archivePath": "packs/miracle_a_rui_shi-v2.zip",
+      "size": 11388,
+      "sha256": "d08dbc20fdacef8fe41956a41dce4298e1daba14a43e43eac237bfb0f4858b39",
+      "archiveSha256": "e2504e9988edeeece562132332290b72b6adf5eba0e8cc6c1a37343b30aebf84"
     },
     {
       "key": "miracle_di_shi_tian",
@@ -1381,6 +2257,18 @@
       "size": 7916,
       "sha256": "3209eeb768ff1bfb42d0c998bcfac96b79ac886b4893148d43f53e21259789be",
       "archiveSha256": "fa79ac749558e14a42d1984d6ab203d4ffc7868340df5298a459e58445e98c92"
+    },
+    {
+      "key": "miracle_hero",
+      "title": "幻武之战",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 383002,
+      "enabled": true,
+      "archivePath": "packs/miracle_hero-v1.zip",
+      "size": 22006,
+      "sha256": "9891bc5d4d9f10f0becde678e9d8f1c22985ac09db4afb1a43986420837fe1e0",
+      "archiveSha256": "db473385eff81d6a75c5a8d00989f41c054010f2723bddac11a3c6eed1769c02"
     },
     {
       "key": "miracle_nuo_ya_clg",
@@ -1397,26 +2285,74 @@
     {
       "key": "miraclexiuermainview",
       "title": "奇迹影蚀·修尔",
-      "version": 1,
+      "version": 2,
       "minSchemaVersion": 2,
       "activityId": 177,
       "enabled": true,
-      "archivePath": "packs/miraclexiuermainview-v1.zip",
-      "size": 4735,
-      "sha256": "73e3f4b4535cbb9816856e61c161f6e533aa5810dbcf0b0d24cc2429c49b1c83",
-      "archiveSha256": "b2626e12c4996f9fa1587e73f108f3b118ac2da310a1554b80c13e66fe8e4079"
+      "archivePath": "packs/miraclexiuermainview-v2.zip",
+      "size": 4737,
+      "sha256": "b068b12ec0497f7653b2816846e624841ba03425264428be67b7c85486b0881c",
+      "archiveSha256": "8ebe778677915eecfd348e88cb76782463ccd878e5da196928ab2479d58ef9b5"
     },
     {
       "key": "miu_ke",
       "title": "绘笔灵花·缪可",
-      "version": 1,
+      "version": 2,
       "minSchemaVersion": 2,
       "activityId": 123014,
       "enabled": true,
-      "archivePath": "packs/miu_ke-v1.zip",
-      "size": 3382,
-      "sha256": "e44e71aff4455de75d24cc0c343b7038d5519de50a5734d85bd6fa9d6438074c",
-      "archiveSha256": "479efdb75aab663576964fc065e8ebb6d126e844453c81d0379aa5633e8dc53c"
+      "archivePath": "packs/miu_ke-v2.zip",
+      "size": 5213,
+      "sha256": "8ee0278efd889c6c09e1e728560a9588bb426e3374a7fb033c567e15ec73624a",
+      "archiveSha256": "dc87104d8d563624ccfa4f1c470a7ce51747b851310470f7d359323b05d16f7b"
+    },
+    {
+      "key": "miya_challenge",
+      "title": "创世天命·弥娅",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 218001,
+      "enabled": true,
+      "archivePath": "packs/miya_challenge-v1.zip",
+      "size": 9792,
+      "sha256": "bfa8f176300f91f37557109950a6c43725ed6271fe1c7392ac2485f189101e38",
+      "archiveSha256": "acfe1be49f71163212a778bc9960c61bfe6937f13d0d9b3c71bfab848fe56737"
+    },
+    {
+      "key": "miya_play_chess",
+      "title": "造化之神·弥娅",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 4,
+      "enabled": true,
+      "archivePath": "packs/miya_play_chess-v1.zip",
+      "size": 6995,
+      "sha256": "2c0edf82fcbb1843034d4285f7d61f0e77506f9c563ac679a6758f636fc42f2b",
+      "archiveSha256": "f204b3d981714362703dbf9479a0e4ae696a80b952e31140cc8a63e196804dc8"
+    },
+    {
+      "key": "mo_yan_challenge",
+      "title": "女皇·末炎",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 20,
+      "enabled": true,
+      "archivePath": "packs/mo_yan_challenge-v1.zip",
+      "size": 10486,
+      "sha256": "54c16843b94617dc5b58ef4d2bec18287fbedb6337ccfae18c536a5972c5c3dd",
+      "archiveSha256": "041b443f03ce9dc76be8274cd6e6acc31284aeaff5c60bae8361492529d053a9"
+    },
+    {
+      "key": "moon_shadow_king_challenge",
+      "title": "极夜·月影王",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 29,
+      "enabled": true,
+      "archivePath": "packs/moon_shadow_king_challenge-v1.zip",
+      "size": 7174,
+      "sha256": "6f41c7a966383bc8c0b7305a622f766219b2d4dee92a731cbfa25ec1a886047f",
+      "archiveSha256": "cea49d02d72f4b69615aa9a45d466d73a6b20d360a7370950f542d12e6a20227"
     },
     {
       "key": "nakeyamainview",
@@ -1443,6 +2379,54 @@
       "archiveSha256": "6a48855923d0ad527cbead35d6684a00aaf38baa56f452aa280c5192910c7f74"
     },
     {
+      "key": "new_summon_pet_obtain",
+      "title": "提琴魔偶·贝朵",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 206001,
+      "enabled": true,
+      "archivePath": "packs/new_summon_pet_obtain-v1.zip",
+      "size": 11541,
+      "sha256": "537a1054ba3e4c82617f522e7363e91d2ef0879bff5b994ed1124b0e0b927888",
+      "archiveSha256": "fc4dd368c25dd425b6dbd9c495dc56fe05becc44b4efc004c381a23b55f11e62"
+    },
+    {
+      "key": "nian_nian",
+      "title": "念念",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 23,
+      "enabled": true,
+      "archivePath": "packs/nian_nian-v1.zip",
+      "size": 4418,
+      "sha256": "ebb99815b1f22fd290a3bf32e5aac49c8569c9e6b93b73acb9dca5d1c2853699",
+      "archiveSha256": "52ae7f73da7ac43c2aa874d868675fe25cecaefac442ddc4ad9c94a39b2e4271"
+    },
+    {
+      "key": "nine_place",
+      "title": "九宫八阵",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 97,
+      "enabled": true,
+      "archivePath": "packs/nine_place-v1.zip",
+      "size": 5886,
+      "sha256": "d46bec190a72c66d28357f2ae22f4561bcdd98e5369db7639e141a356a010b9e",
+      "archiveSha256": "72216eaaad46d7117fa2a6962edc66ec35af01d3d70d5d0568bc6719f4c2eb9a"
+    },
+    {
+      "key": "nsop_illusory_emperor",
+      "title": "百相之燚·幻皇",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 206002,
+      "enabled": true,
+      "archivePath": "packs/nsop_illusory_emperor-v1.zip",
+      "size": 8282,
+      "sha256": "88ac0467a2ab2fb1b475fc5ef69163da84e06c2c4b17481a8269167d522ff86b",
+      "archiveSha256": "2362de87cd475d067395c395a7066e7faf19fcc3bc8e89738f36eb3d3ce80a0b"
+    },
+    {
       "key": "nuo_ya_sister_clg",
       "title": "神曜昼夜·诺雅",
       "version": 1,
@@ -1453,6 +2437,18 @@
       "size": 6894,
       "sha256": "975fb2a8612349e4f1c76b273720074f81801bcf8c6d16f0dc9ce3c7a578893a",
       "archiveSha256": "080d96e5881f9de623b4201557c3f1c03d2ecf58b416c4f3fbd5b3cfaccd4d02"
+    },
+    {
+      "key": "nuoya",
+      "title": "昼夜女神·诺雅",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 22,
+      "enabled": true,
+      "archivePath": "packs/nuoya-v1.zip",
+      "size": 4761,
+      "sha256": "e163ea869c447f56efb2591b4ba442d019bd91ccd778ddad0dedeaea301d3e3f",
+      "archiveSha256": "04a44d73587bc60006395df193b89b05f6c2423f74f2baa5df01bf6535208280"
     },
     {
       "key": "origin_god_dragon_clg",
@@ -1503,6 +2499,30 @@
       "archiveSha256": "834c975833420bf1148d75c8e8a40c9b53f1980fa620987dae665624a65107d5"
     },
     {
+      "key": "paladin_challenge",
+      "title": "圣骑·炎神",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 45,
+      "enabled": true,
+      "archivePath": "packs/paladin_challenge-v1.zip",
+      "size": 7512,
+      "sha256": "0ed47db64775b8d71f8a79c0ae5a05f578244650aa530f32cc857b256796f9ab",
+      "archiveSha256": "02d8042f93c97ceb31fcbbb49db0b1085ef93595a57d47a70e0bd3561e3931e3"
+    },
+    {
+      "key": "panduola",
+      "title": "梦蝶·潘多拉",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 2,
+      "enabled": true,
+      "archivePath": "packs/panduola-v1.zip",
+      "size": 3620,
+      "sha256": "79cbe1ff78e718cc81fa78f8cd6e35c1083b5038d94fe47a81183d62b7ebd16b",
+      "archiveSha256": "80989d82dda3b57f3740ebdd1cfb7a3dbe034d85093069f8741198ecab406cea"
+    },
+    {
       "key": "parallel_king_dragon",
       "title": "耀穹尊主·王者圣龙",
       "version": 1,
@@ -1513,6 +2533,102 @@
       "size": 3306,
       "sha256": "85409eca791433cb93ecb6659076b5f0be03345c3c168f7c3eefc05bae77a5cb",
       "archiveSha256": "2867f167e205414d60c136b91c0e28d74f3987d3fcd3866d1960a13a6791fb25"
+    },
+    {
+      "key": "pet_active_get_huan_xin_qing",
+      "title": "月梦·幻心晴",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 401001,
+      "enabled": true,
+      "archivePath": "packs/pet_active_get_huan_xin_qing-v1.zip",
+      "size": 6769,
+      "sha256": "68a92d1cb9cfac28d42b9570b84e86accaaed1992c788d4b517ee5be75ee47e7",
+      "archiveSha256": "dbb09abaedfb309c271fb179c4a28d4a33ef138fcb9cc2c541e685a35cd21648"
+    },
+    {
+      "key": "pet_active_get_wu_shen",
+      "title": "御势斗天·武神",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 401002,
+      "enabled": true,
+      "archivePath": "packs/pet_active_get_wu_shen-v1.zip",
+      "size": 6776,
+      "sha256": "a974cffabd60cb6ae9eba4c0638463e16c081540973a0f19733f6db65ad9b789",
+      "archiveSha256": "77676218b93d9201a757445628387d993124204431527d8ec117af9e9b5671ba"
+    },
+    {
+      "key": "pupil_challenge",
+      "title": "无间魔焰·瞳",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 21,
+      "enabled": true,
+      "archivePath": "packs/pupil_challenge-v1.zip",
+      "size": 10523,
+      "sha256": "2ab88bfe4371a0676937c5769e967ceb8051e09a127a64887d4be79c5337fe9e",
+      "archiveSha256": "0ab992a9f11beab5f6c25cd4acfa77c763f8db0457092020eb91f5129d7eb2ae"
+    },
+    {
+      "key": "qi_challenge",
+      "title": "救世圣钥·启",
+      "version": 1,
+      "minSchemaVersion": 1,
+      "activityId": 244001,
+      "enabled": true,
+      "archivePath": "packs/qi_challenge-v1.zip",
+      "size": 6618,
+      "sha256": "39bb37ed688406986af16b18e7be16bb5bf436ae6b48b458b5bdaf4ac7a56116",
+      "archiveSha256": "01af1fbfa3de49ddd33e803cad80649e9f1ff68fe0d476d9f155dac66c3904bf"
+    },
+    {
+      "key": "sai_fu",
+      "title": "水中幽冥·赛芙",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 123012,
+      "enabled": true,
+      "archivePath": "packs/sai_fu-v1.zip",
+      "size": 5245,
+      "sha256": "acfeca48448f66e5cc429ffd910dc4abccd5f7604fb59ae409be59e1b39995fe",
+      "archiveSha256": "9b60a86c0a109feb263ece6eb3762ba09a7300c468db5f6ffa3686db010e16e4"
+    },
+    {
+      "key": "saint_knight_rui",
+      "title": "圣骑·迷踪",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 172001,
+      "enabled": true,
+      "archivePath": "packs/saint_knight_rui-v1.zip",
+      "size": 18624,
+      "sha256": "54e959d259a2f307a7e5bc39ec30c67092d120e47509b1ee4954adda66e24684",
+      "archiveSha256": "e301dcab7e116f7aef13a42cd59032ee49402c66a32a3f4c045ebb1c5cf39391"
+    },
+    {
+      "key": "saint_knight_tian",
+      "title": "圣骑·天闪",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 44,
+      "enabled": true,
+      "archivePath": "packs/saint_knight_tian-v1.zip",
+      "size": 13136,
+      "sha256": "04c2c13af50caafc606c7cec9ba1f8df984fbb60d773c1908c75e0dfd483540e",
+      "archiveSha256": "efe60cffc056b9dba0060ac10492c55c3f356988776e8c0b8ff5238f5958f376"
+    },
+    {
+      "key": "saint_knight_yan_luo",
+      "title": "圣骑·阎罗",
+      "version": 1,
+      "minSchemaVersion": 1,
+      "activityId": 46,
+      "enabled": true,
+      "archivePath": "packs/saint_knight_yan_luo-v1.zip",
+      "size": 7807,
+      "sha256": "f1435cffbfb0f44c481972b25aef29f83aa0f3646a02f29a7e680b44b7ce4a93",
+      "archiveSha256": "dce2b859b8e9500e7f63facb4a25b5e8806adf9ac267ebea51581e2c4197ac24"
     },
     {
       "key": "shadow_dragon_clg",
@@ -1527,16 +2643,28 @@
       "archiveSha256": "d4898f0192f6c05d3786ea26423f846439ce617d80b9b97e92542b23875d3899"
     },
     {
+      "key": "shen_ji_challenge",
+      "title": "神祭·萨拉诺斯",
+      "version": 2,
+      "minSchemaVersion": 3,
+      "activityId": 312001,
+      "enabled": true,
+      "archivePath": "packs/shen_ji_challenge-v2.zip",
+      "size": 7730,
+      "sha256": "c8e4e13ffba0cfa3cd1deea55eaa97e2ca0c0633eb79bfafb7534832f0897840",
+      "archiveSha256": "4446ff4eae84a7920d0444de6fd8e0f675b174c878e7acee8de7b98ec22b0334"
+    },
+    {
       "key": "shen_yao_zheng_li",
       "title": "神曜轮回·正理",
-      "version": 1,
+      "version": 2,
       "minSchemaVersion": 2,
       "activityId": 135003,
       "enabled": true,
-      "archivePath": "packs/shen_yao_zheng_li-v1.zip",
-      "size": 4225,
-      "sha256": "428492b8955fcba501d7003e5a2384efa01bb5a16270cab2e045f3f4e55ae0ca",
-      "archiveSha256": "e6e76a1b2f2c72edcac0e1e999f485702f57663f02f998982ea2c13c52947a70"
+      "archivePath": "packs/shen_yao_zheng_li-v2.zip",
+      "size": 4371,
+      "sha256": "5aa046e8a5c8250c957802497962405af620a86ebb582bc5a2ea5cf2b61c5bdc",
+      "archiveSha256": "080779758ec2ffb5ff0b7421e6a2e03303884fbd98623e2f1c28e274d65eac18"
     },
     {
       "key": "shi_zu_dragon_clg",
@@ -1551,16 +2679,40 @@
       "archiveSha256": "c5a3347b9c2808cf4601030d08a271716ae6c2aea04aa5f83383b2c25554aa9b"
     },
     {
+      "key": "si_yuan",
+      "title": "缘来如此·司缘",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 110005,
+      "enabled": true,
+      "archivePath": "packs/si_yuan-v1.zip",
+      "size": 4005,
+      "sha256": "fc56cd8c3b02c760e231157de531410f32af3d23b6c205795fd7f96abee72e02",
+      "archiveSha256": "de0cbda739c58012694a467a58fbaa80f0fe207e297b6e685b103271a82677f1"
+    },
+    {
       "key": "small_luyngarde",
       "title": "终末苏醒·小路因",
-      "version": 1,
+      "version": 2,
       "minSchemaVersion": 2,
       "activityId": 110009,
       "enabled": true,
-      "archivePath": "packs/small_luyngarde-v1.zip",
-      "size": 3764,
-      "sha256": "caa9e756e47292eb6dd4c3674306f67a1880ce90595e154a74fe40ecb4475ad8",
-      "archiveSha256": "b859c82be47ac7e2f666132decee1fa5c17713d10b1090f5c67262e9f0363783"
+      "archivePath": "packs/small_luyngarde-v2.zip",
+      "size": 3997,
+      "sha256": "48ffe3c95b759b09c2892c19eef2a375414b076c75bed5078f7f8a7f7036c60c",
+      "archiveSha256": "10ba8903ccf02442ac3cc0e08382c45e3a4b804f378817f70493f6987550c54d"
+    },
+    {
+      "key": "space_time_dragon",
+      "title": "无限时空·龙尊",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 110001,
+      "enabled": true,
+      "archivePath": "packs/space_time_dragon-v1.zip",
+      "size": 4012,
+      "sha256": "dd90f5a8439e66f38c20d6e5b6801f1abe6fee53ef2013cc5edab87728ee21af",
+      "archiveSha256": "1ed1e1ca3c49094d89f80664d14b0e71db344d1b85512d99a4ba33b86c222171"
     },
     {
       "key": "summon_master_hope_clg",
@@ -1611,28 +2763,40 @@
       "archiveSha256": "db036f4d489f29c6e1f46f697880d18ddcad7eafe44535720701b84fb9c8c7f5"
     },
     {
+      "key": "sy_tian_man_wang",
+      "title": "神曜八荒·天蛮王",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 127,
+      "enabled": true,
+      "archivePath": "packs/sy_tian_man_wang-v1.zip",
+      "size": 10860,
+      "sha256": "f70a77d2ba70ab9b39c671a65fdf26069c91061b15c549728dd9a1aad2925447",
+      "archiveSha256": "3911d61357c475288dd77e0be8bc37d39f7a8dda0ab1e4b831ae417d793b8c64"
+    },
+    {
       "key": "syxixiclg_lv1",
       "title": "神曜甜心·茜茜（简单）",
-      "version": 1,
+      "version": 2,
       "minSchemaVersion": 1,
       "activityId": 126002,
       "enabled": true,
-      "archivePath": "packs/syxixiclg_lv1-v1.zip",
-      "size": 4070,
-      "sha256": "450e2163b684a527fc1700585f37709c81b1f9332aa85b83a197405fedc28664",
-      "archiveSha256": "7c6b3b6046c87fb869fb84369509ec19d17c01e716f5d9c2071f29764b79254e"
+      "archivePath": "packs/syxixiclg_lv1-v2.zip",
+      "size": 4805,
+      "sha256": "1b88fc05ecb6177aae1225829b9ff0e05592c8cbd0b024b6722ec15eb841b65a",
+      "archiveSha256": "11327d4b3cdf1a100556229ca2ead8bb73e63df2b26c62c031340b24761deba4"
     },
     {
       "key": "syxixiclg_lv2",
       "title": "神曜甜心·茜茜（普通）",
-      "version": 1,
+      "version": 2,
       "minSchemaVersion": 2,
       "activityId": 128002,
       "enabled": true,
-      "archivePath": "packs/syxixiclg_lv2-v1.zip",
-      "size": 3058,
-      "sha256": "963f174d37d00e0be06207d051aace707c6e809e7df77fd0bd87886e8d5e9583",
-      "archiveSha256": "6141d7bcdc564e09998bbad8743ba3739a44501aad41c6993bd40fef8418026f"
+      "archivePath": "packs/syxixiclg_lv2-v2.zip",
+      "size": 3077,
+      "sha256": "c6fbde7780e7c2dd0310be2744ef65acf8e9c088be824fec22a732b92b580326",
+      "archiveSha256": "b4a2ff6e8256aa381116230ee16fa21d480e3fd3774fd06040d6c5aaf4ffb11b"
     },
     {
       "key": "syxixiclg_lv3",
@@ -1647,6 +2811,30 @@
       "archiveSha256": "899a9f23efaacbd7dbf6005d6502adc31572926e468e4fad2ca69396d0541a3b"
     },
     {
+      "key": "teshamu",
+      "title": "神执统帅·特莎姆",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 288001,
+      "enabled": true,
+      "archivePath": "packs/teshamu-v1.zip",
+      "size": 7760,
+      "sha256": "96fabb83b02719a2435b67ef390a2b70612c81a3de2ddeaec6bd40cd3aaa4c1a",
+      "archiveSha256": "897f55cbe6682b8312f10c18dce82ce66f13082515d646df80fb5135f6e5d1b7"
+    },
+    {
+      "key": "tian_man_wang_challenge",
+      "title": "战神·天蛮王",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 18,
+      "enabled": true,
+      "archivePath": "packs/tian_man_wang_challenge-v1.zip",
+      "size": 10567,
+      "sha256": "72f787be2c168ebba70fc5be62c91d18a3bacbfbd4f8eac55d306c452cc100f0",
+      "archiveSha256": "ffc85422afa13c5dac8b156b0be3a256c7fc7302a1540375ed0f80e60787e504"
+    },
+    {
       "key": "titan_fan_tian",
       "title": "司命泰坦·梵天",
       "version": 1,
@@ -1657,6 +2845,66 @@
       "size": 5038,
       "sha256": "a6082b6fcc41ad34ff1f29423c69145fed4d4377fdf4d50b83b5c8c9f53e970e",
       "archiveSha256": "5de7268d448f24d18b984535a7cd28f321a5899322468936e80a003d3dd752e8"
+    },
+    {
+      "key": "tq_king_dragon",
+      "title": "天元·王者圣龙",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 48,
+      "enabled": true,
+      "archivePath": "packs/tq_king_dragon-v1.zip",
+      "size": 10432,
+      "sha256": "8f6d82998c641a8c4d47f4d5f8db744afcaff6b373289790e749e9488bc48269",
+      "archiveSha256": "291f551548b451266cbac7ce3642441ea8d9b67d0bd2f4201f88a27d7f50788a"
+    },
+    {
+      "key": "tuntianchallengemainview",
+      "title": "逆海吞天·兰德斯",
+      "version": 1,
+      "minSchemaVersion": 1,
+      "activityId": 289001,
+      "enabled": true,
+      "archivePath": "packs/tuntianchallengemainview-v1.zip",
+      "size": 6720,
+      "sha256": "39298c5e67c5eb389bb10b8672d0dddbafd5db597a1972a2643d36798215ee9a",
+      "archiveSha256": "3248b91d2f61fd3dc788ec55049b6f38fdf685626ef9d62bb8e8be41e1dee7c8"
+    },
+    {
+      "key": "vireta_psychic",
+      "title": "迷魇之主·维蕾塔（通灵试炼）",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 123011,
+      "enabled": true,
+      "archivePath": "packs/vireta_psychic-v1.zip",
+      "size": 5315,
+      "sha256": "407003698662db5849f97628739af2309b967f50d8ae09382f03cbd5999cf40e",
+      "archiveSha256": "82a6a1c62615cfcd3f53e8a1bc7403292021b6d320649ce9caa47bef1796aa84"
+    },
+    {
+      "key": "vireta_rounds",
+      "title": "迷魇之主·维蕾塔（回合试炼）",
+      "version": 1,
+      "minSchemaVersion": 1,
+      "activityId": 123009,
+      "enabled": true,
+      "archivePath": "packs/vireta_rounds-v1.zip",
+      "size": 5271,
+      "sha256": "ddff929b7e87cf55efc6b8f71c9d83e692cc7cbeb887cf9271eb260a9e76f602",
+      "archiveSha256": "36547ccc176dc5094a2a6ee1920ff6d2629e49f9cdc8d3bd3a49f9e1469348b2"
+    },
+    {
+      "key": "vireta_survival",
+      "title": "迷魇之主·维蕾塔（存活试炼）",
+      "version": 1,
+      "minSchemaVersion": 1,
+      "activityId": 123010,
+      "enabled": true,
+      "archivePath": "packs/vireta_survival-v1.zip",
+      "size": 5269,
+      "sha256": "e5b24d2b2c13a83543c186771d55c86babf8853b3b33881b049a2eceafec5e33",
+      "archiveSha256": "e841e48dc9d8a0ec483b3e324001fc2fbd5d5c7968421256b5e4de72d3d089ed"
     },
     {
       "key": "water_tian_yan",
@@ -1707,6 +2955,42 @@
       "archiveSha256": "796ec55aecd65b6b6c61ab33e7a55ab7efec61c94af74c7c94975cd59471be62"
     },
     {
+      "key": "xing_jiang_formula",
+      "title": "璨境女神·星绛（繁星）",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 126001,
+      "enabled": true,
+      "archivePath": "packs/xing_jiang_formula-v1.zip",
+      "size": 4905,
+      "sha256": "2ba5cc7d2ac591faa74281c866547897155583e6a49392199d8c0ce82d8ee75f",
+      "archiveSha256": "36fa90f6c412847e30403a1a06d983a6f914b234216fe1ab09b15f4ec86b7450"
+    },
+    {
+      "key": "xing_jiang_future",
+      "title": "璨境女神·星绛（璨境）",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 128001,
+      "enabled": true,
+      "archivePath": "packs/xing_jiang_future-v1.zip",
+      "size": 3117,
+      "sha256": "dc9a67b94700f9b159845ef20c5138b586b5bd65b9ec4388a09ec4caf5f9b1f5",
+      "archiveSha256": "287a165abb2a5684aa3074f39b3f2c71dcb1d625cc7b45f7aefc2f8b39acc78f"
+    },
+    {
+      "key": "xing_jiang_sky",
+      "title": "璨境女神·星绛（绛天）",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 123002,
+      "enabled": true,
+      "archivePath": "packs/xing_jiang_sky-v1.zip",
+      "size": 5297,
+      "sha256": "2b1e8eaca4a2922974a537846ce494b97df7bc0395df008cad2caf7639896fbb",
+      "archiveSha256": "87a467ebd5519d3d48c488de693e317339698cbeb4b10d550f376066c63d8aca"
+    },
+    {
       "key": "xing_luo",
       "title": "神王·星洛",
       "version": 1,
@@ -1719,6 +3003,30 @@
       "archiveSha256": "5f441af40247f9e2113dcafbabd10925941cf5b23ad2f1845c6068c8f76c0e1a"
     },
     {
+      "key": "xiu_mum",
+      "title": "殛魔之主·安",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 239001,
+      "enabled": true,
+      "archivePath": "packs/xiu_mum-v1.zip",
+      "size": 8372,
+      "sha256": "e9544a2744cce7d46dffc3cb3b9b08aa2aa8bd9bb52f708d08395b7069e64dec",
+      "archiveSha256": "f3959f56a93fbb6536075108a4d8abec5db6ef87573854446c2473731511d929"
+    },
+    {
+      "key": "xiu_nuo_brotherhood",
+      "title": "晞光神魔·修诺",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 208001,
+      "enabled": true,
+      "archivePath": "packs/xiu_nuo_brotherhood-v1.zip",
+      "size": 11374,
+      "sha256": "f3548f05aaad19f40f75e6ab4da7d37b9aafe8b3f84ea8e7c46487e733d41aef",
+      "archiveSha256": "b6d611e23560ef6885f387a706957942e6a39ef223baba022458ec3c35852a97"
+    },
+    {
       "key": "yin_zhi_clg",
       "title": "乐律之神·音织",
       "version": 1,
@@ -1729,6 +3037,30 @@
       "size": 3710,
       "sha256": "bbd12a8bcc8416256f4ee702f8bf727238e1d59943643b62561519b0561664a9",
       "archiveSha256": "b920ef179e513da980e7f3bde034fa84e559df9501a88bd3c10d34515bc4ace8"
+    },
+    {
+      "key": "yishi_challenge",
+      "title": "继承者·以世",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 99,
+      "enabled": true,
+      "archivePath": "packs/yishi_challenge-v1.zip",
+      "size": 4619,
+      "sha256": "84eb71d1b2d0d9d9115f11a879fe2fa770c944ddb027de2f0070e5094a356717",
+      "archiveSha256": "61dc3c035039f95720c749d24b2261e06fe05bd14958c04a55307d25a54f2a1c"
+    },
+    {
+      "key": "yu_hui_challenge",
+      "title": "征战诡影·余灰",
+      "version": 1,
+      "minSchemaVersion": 2,
+      "activityId": 107,
+      "enabled": true,
+      "archivePath": "packs/yu_hui_challenge-v1.zip",
+      "size": 3129,
+      "sha256": "14cffec0df57d919b210ed655fd15a2a1f8160d9ae2b30406d63bdbae006b84e",
+      "archiveSha256": "de664b6ce22eb0ef51d1086bd6646b7b81706bc60e0be7a0c9f3f184d95441c1"
     },
     {
       "key": "yuan_huang",
@@ -1753,13 +3085,25 @@
       "size": 5685,
       "sha256": "da65abaa43851bc3b0fe7ca389cf99888c1fb654158e7963ad24eaf8542393cd",
       "archiveSha256": "eb619fe3697138a8ed9c4c86672bb5e6ad7bfe085038372611f0c5066c35642b"
+    },
+    {
+      "key": "zhi_xu_long",
+      "title": "神罚·秩序圣龙",
+      "version": 1,
+      "minSchemaVersion": 3,
+      "activityId": 27,
+      "enabled": true,
+      "archivePath": "packs/zhi_xu_long-v1.zip",
+      "size": 8425,
+      "sha256": "3348cae9ce810d43dca9f3d6ccdf8b15fa48ba3ba49eef63b7f034e77965b34b",
+      "archiveSha256": "f2130f48251a5010c3af77b14d2fee92ace54df0ce16a5fee3102c5c39772e38"
     }
   ],
   "uiKit": {
     "path": "shared/ui_kit.lua",
-    "size": 38413,
-    "sha256": "52b59a15302791329ad5218fe61873b29a4aea5bfe794710017fcc4804715cdc"
+    "size": 66610,
+    "sha256": "dffac56aec9b92e0800e0fcb101d31056621773e919db0d654ece6f153136fe7"
   },
   "publicKey": "03f897f00cb3df8dbfdc5720c1d574284acec616805afa9df191c058b76e29b78b",
-  "signature": "c63f1447c8865c35b8d45d5a9cce42eca2953b881bdb13760fcde9ab611b7d6d3e73b22f588d78747828ee51627359685a5876c2412d13bd1d4dfc3c53131f26"
+  "signature": "92d7aa74e191b2219b0344953fd9d03c73c1917f3577de93f231c5ca67eeab1c479e7256daf2727249bf5db738482352f0e491885f0ad8f88e97f63f67d3f2e9"
 }
