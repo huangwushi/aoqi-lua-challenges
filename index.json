@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T04:59:58.769205Z",
+  "generatedAt": "2026-12-26T05:51:48.083247Z",
   "packs": [
     {
       "key": "angel_power",
@@ -617,14 +617,14 @@
     {
       "key": "divine_pandora",
       "title": "神曜梦蝶·潘多拉",
-      "version": 1,
+      "version": 2,
       "minSchemaVersion": 2,
       "activityId": 170,
       "enabled": true,
-      "archivePath": "packs/divine_pandora-v1.zip",
-      "size": 4482,
-      "sha256": "f2bac66b894d1a75cbaefcb8e187cee10d622315c3d98c47c5c1d7b892f257ce",
-      "archiveSha256": "a8f5370741f6fb487c740f4bb05bbae94b6b55120828936170d132c9e13dd4d8"
+      "archivePath": "packs/divine_pandora-v2.zip",
+      "size": 4576,
+      "sha256": "776fd02c69ddaecfd6f46c1df1906f636f7b27f9cf3148b6e6ed419b4db44bee",
+      "archiveSha256": "9fa4d1fe26f47561efd2f10fe32e917c6b76bdc78ae0bbc9b4ffd6ddb1469e8b"
     },
     {
       "key": "divine_saint_knight_fire_god",
@@ -1761,5 +1761,5 @@
     "sha256": "52b59a15302791329ad5218fe61873b29a4aea5bfe794710017fcc4804715cdc"
   },
   "publicKey": "03f897f00cb3df8dbfdc5720c1d574284acec616805afa9df191c058b76e29b78b",
-  "signature": "71a7472472c0a46358535344cc70fb3b45ef5bb0183c23c5b44d12d26ff923505af23652db320f6616b3415f6583f359106ff7c317eb434a4df761d83200d880"
+  "signature": "11c5334d42e9198447cfbd9fee2a745bed50c032937c2be7358110afc2c9abc7503bada5473f4029f5e5ce5935edc18b525bafb6ef95148b42027137b53ec0e5"
 }
