@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T10:13:54.660668Z",
+  "generatedAt": "2026-12-30T07:05:50.127627Z",
   "packs": [
     {
       "key": "ai_xin_mm_plus",
@@ -2705,14 +2705,14 @@
     {
       "key": "originDualDragon",
       "title": "源起双生圣龙",
-      "version": 1,
+      "version": 2,
       "minSchemaVersion": 4,
       "activityId": 618001,
       "enabled": true,
-      "archivePath": "packs/originDualDragon-v1.zip",
-      "size": 5133,
-      "sha256": "6d2043aed3ac557c39fa5bdfa569ec302c426813cac476156c37684e7133f411",
-      "archiveSha256": "0c67befa8b1de80ec94c3fa2b48da80168ff3e770ab990b420eb1fcbae5b2946"
+      "archivePath": "packs/originDualDragon-v2.zip",
+      "size": 5160,
+      "sha256": "a82074097030e12dc017afc76e15b6be697f1b0fe6977e7035dc538d15fc107e",
+      "archiveSha256": "3b4ba554f16a9af2bc02eb5d83f173a5a6c9f90dad1326992a2aea371dd51abd"
     },
     {
       "key": "originDuoLa",
@@ -3185,14 +3185,14 @@
     {
       "key": "originShengJi",
       "title": "源起圣祭圣龙",
-      "version": 1,
+      "version": 2,
       "minSchemaVersion": 4,
       "activityId": 656001,
       "enabled": true,
-      "archivePath": "packs/originShengJi-v1.zip",
-      "size": 6184,
-      "sha256": "9f1982b6e37fa95d4f47c67d29f4b4737e7ab9190a95fbf35e38e64c365bcada",
-      "archiveSha256": "ae3333416998cfabb8866285d3982c5ab87942309f44d80236158900e5bae298"
+      "archivePath": "packs/originShengJi-v2.zip",
+      "size": 6230,
+      "sha256": "e431cf9c4e8db482040e5d749ea28091a007739cdd906592261c0d50e0436160",
+      "archiveSha256": "11fd46fcc197e64816387e855a2ff328de7ab3f10c716e0335e33adce60c2e76"
     },
     {
       "key": "originSummonMoyan",
@@ -4017,5 +4017,5 @@
     "sha256": "dffac56aec9b92e0800e0fcb101d31056621773e919db0d654ece6f153136fe7"
   },
   "publicKey": "03f897f00cb3df8dbfdc5720c1d574284acec616805afa9df191c058b76e29b78b",
-  "signature": "ee5a68f0d5c5daa17da1a78998408be3d0e851adfa7a26618f03bf7390309a6b69c454a9a9396cba090a5e439c3c9587fea553bf0f489c5a0688aa33bc8154b0"
+  "signature": "6e4a840ca3840c7cf21ebdc3fd823d11cbcb96863e10d3e92737b771e36990920831b0fc375c3b231082f7db27a969559d86033191e94fb371c23a04527fbca4"
 }
